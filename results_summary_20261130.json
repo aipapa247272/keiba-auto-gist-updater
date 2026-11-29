@@ -1,0 +1,77 @@
+{
+  "ymd": "20261130",
+  "generated_at": "2026-11-29 21:28:02",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 4,
+    "hit_count": 0,
+    "miss_count": 4,
+    "hit_rate": 0.0,
+    "total_investment": 3300,
+    "total_payout": 0,
+    "net_profit": -3300,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202644113009",
+      "race_name": "B3六",
+      "venue": "大井",
+      "prediction_type": "recommend",
+      "investment": 2100,
+      "combo_count": 21,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.7,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2100,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202644113004",
+      "race_name": "C2131415(C214)",
+      "venue": "大井",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.15,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202644113006",
+      "race_name": "C2131415(C214)",
+      "venue": "大井",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.9,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202644113012",
+      "race_name": "シリウス賞競走(B2)",
+      "venue": "大井",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.15,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}
