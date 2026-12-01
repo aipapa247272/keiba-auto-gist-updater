@@ -1,16 +1,16 @@
 {
   "ymd": "20261201",
-  "generated_at": "2026-12-01 06:19:55",
+  "generated_at": "2026-12-01 08:06:05",
   "logic_version": "v12",
   "summary": {
     "total_races": 3,
-    "hit_count": 0,
-    "miss_count": 3,
-    "hit_rate": 0.0,
+    "hit_count": 1,
+    "miss_count": 2,
+    "hit_rate": 33.3,
     "total_investment": 3000,
-    "total_payout": 0,
-    "net_profit": -3000,
-    "recovery_rate": 0.0
+    "total_payout": 3100,
+    "net_profit": 100,
+    "recovery_rate": 103.3
   },
   "details": [
     {
@@ -22,11 +22,11 @@
       "combo_count": 22,
       "per_bet_investment": 100,
       "synthetic_odds": 3.65,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -2200,
-      "reason": "着順データなし"
+      "hit": true,
+      "hit_type": "三連複",
+      "payout": 3100,
+      "profit": 900,
+      "reason": "的中 8-3-1"
     },
     {
       "race_id": "202636120101",
