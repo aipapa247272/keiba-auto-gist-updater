@@ -1,0 +1,62 @@
+{
+  "ymd": "20261201",
+  "generated_at": "2026-12-01 09:15:43",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 3,
+    "hit_count": 1,
+    "miss_count": 2,
+    "hit_rate": 33.3,
+    "total_investment": 3000,
+    "total_payout": 3100,
+    "net_profit": 100,
+    "recovery_rate": 103.3
+  },
+  "details": [
+    {
+      "race_id": "202636120109",
+      "race_name": "B2三組",
+      "venue": "水沢",
+      "prediction_type": "recommend",
+      "investment": 2200,
+      "combo_count": 22,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.65,
+      "hit": true,
+      "hit_type": "三連複",
+      "payout": 3100,
+      "profit": 900,
+      "reason": "的中 8-3-1"
+    },
+    {
+      "race_id": "202636120101",
+      "race_name": "C2四組",
+      "venue": "水沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.7,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 8-12-4, 4点中)"
+    },
+    {
+      "race_id": "202644120110",
+      "race_name": "オリオン座特別競走(C2)",
+      "venue": "大井",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.15,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}

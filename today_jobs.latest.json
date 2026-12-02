@@ -1,13 +1,466 @@
 {
-  "date": "20261023",
-  "generated_at": "2026-10-22T03:32:41.722978+09:00",
+  "date": "20261202",
+  "generated_at": "2026-12-01T15:03:53.296799+09:00",
   "is_weekend": false,
-  "weekday": "金",
-  "total_race_count": 0,
-  "total_venues": 0,
+  "weekday": "水",
+  "total_race_count": 36,
+  "total_venues": 3,
   "jra_races": 0,
-  "nar_races": 0,
-  "race_ids": [],
-  "selected_predictions": [],
-  "races_by_venue": {}
+  "nar_races": 36,
+  "race_ids": [
+    "202644120201",
+    "202644120202",
+    "202644120203",
+    "202644120204",
+    "202644120205",
+    "202644120206",
+    "202644120207",
+    "202644120208",
+    "202644120209",
+    "202644120210",
+    "202644120211",
+    "202644120212",
+    "202647120201",
+    "202647120202",
+    "202647120203",
+    "202647120204",
+    "202647120205",
+    "202647120206",
+    "202647120207",
+    "202647120208",
+    "202647120209",
+    "202647120210",
+    "202647120211",
+    "202647120212",
+    "202650120201",
+    "202650120202",
+    "202650120203",
+    "202650120204",
+    "202650120205",
+    "202650120206",
+    "202650120207",
+    "202650120208",
+    "202650120209",
+    "202650120210",
+    "202650120211",
+    "202650120212"
+  ],
+  "selected_predictions": [
+    {
+      "race_id": "202644120201",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 1,
+        "レース名": "1R"
+      }
+    },
+    {
+      "race_id": "202644120202",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 2,
+        "レース名": "2R"
+      }
+    },
+    {
+      "race_id": "202644120203",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 3,
+        "レース名": "3R"
+      }
+    },
+    {
+      "race_id": "202644120204",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 4,
+        "レース名": "4R"
+      }
+    },
+    {
+      "race_id": "202644120205",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 5,
+        "レース名": "5R"
+      }
+    },
+    {
+      "race_id": "202644120206",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 6,
+        "レース名": "6R"
+      }
+    },
+    {
+      "race_id": "202644120207",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 7,
+        "レース名": "7R"
+      }
+    },
+    {
+      "race_id": "202644120208",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 8,
+        "レース名": "8R"
+      }
+    },
+    {
+      "race_id": "202644120209",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 9,
+        "レース名": "9R"
+      }
+    },
+    {
+      "race_id": "202644120210",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 10,
+        "レース名": "10R"
+      }
+    },
+    {
+      "race_id": "202644120211",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 11,
+        "レース名": "11R"
+      }
+    },
+    {
+      "race_id": "202644120212",
+      "race_info": {
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
+        "race_no": 12,
+        "レース名": "12R"
+      }
+    },
+    {
+      "race_id": "202647120201",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 1,
+        "レース名": "1R"
+      }
+    },
+    {
+      "race_id": "202647120202",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 2,
+        "レース名": "2R"
+      }
+    },
+    {
+      "race_id": "202647120203",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 3,
+        "レース名": "3R"
+      }
+    },
+    {
+      "race_id": "202647120204",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 4,
+        "レース名": "4R"
+      }
+    },
+    {
+      "race_id": "202647120205",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 5,
+        "レース名": "5R"
+      }
+    },
+    {
+      "race_id": "202647120206",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 6,
+        "レース名": "6R"
+      }
+    },
+    {
+      "race_id": "202647120207",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 7,
+        "レース名": "7R"
+      }
+    },
+    {
+      "race_id": "202647120208",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 8,
+        "レース名": "8R"
+      }
+    },
+    {
+      "race_id": "202647120209",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 9,
+        "レース名": "9R"
+      }
+    },
+    {
+      "race_id": "202647120210",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 10,
+        "レース名": "10R"
+      }
+    },
+    {
+      "race_id": "202647120211",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 11,
+        "レース名": "11R"
+      }
+    },
+    {
+      "race_id": "202647120212",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 12,
+        "レース名": "12R"
+      }
+    },
+    {
+      "race_id": "202650120201",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 1,
+        "レース名": "1R"
+      }
+    },
+    {
+      "race_id": "202650120202",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 2,
+        "レース名": "2R"
+      }
+    },
+    {
+      "race_id": "202650120203",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 3,
+        "レース名": "3R"
+      }
+    },
+    {
+      "race_id": "202650120204",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 4,
+        "レース名": "4R"
+      }
+    },
+    {
+      "race_id": "202650120205",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 5,
+        "レース名": "5R"
+      }
+    },
+    {
+      "race_id": "202650120206",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 6,
+        "レース名": "6R"
+      }
+    },
+    {
+      "race_id": "202650120207",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 7,
+        "レース名": "7R"
+      }
+    },
+    {
+      "race_id": "202650120208",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 8,
+        "レース名": "8R"
+      }
+    },
+    {
+      "race_id": "202650120209",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 9,
+        "レース名": "9R"
+      }
+    },
+    {
+      "race_id": "202650120210",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 10,
+        "レース名": "10R"
+      }
+    },
+    {
+      "race_id": "202650120211",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 11,
+        "レース名": "11R"
+      }
+    },
+    {
+      "race_id": "202650120212",
+      "race_info": {
+        "venue": "園田",
+        "venue_code": "50",
+        "venue_type": "NAR",
+        "race_no": 12,
+        "レース名": "12R"
+      }
+    }
+  ],
+  "races_by_venue": {
+    "44": {
+      "name": "大井",
+      "type": "NAR",
+      "race_id_map": {
+        "1": "202644120201",
+        "2": "202644120202",
+        "3": "202644120203",
+        "4": "202644120204",
+        "5": "202644120205",
+        "6": "202644120206",
+        "7": "202644120207",
+        "8": "202644120208",
+        "9": "202644120209",
+        "10": "202644120210",
+        "11": "202644120211",
+        "12": "202644120212"
+      }
+    },
+    "47": {
+      "name": "笠松",
+      "type": "NAR",
+      "race_id_map": {
+        "1": "202647120201",
+        "2": "202647120202",
+        "3": "202647120203",
+        "4": "202647120204",
+        "5": "202647120205",
+        "6": "202647120206",
+        "7": "202647120207",
+        "8": "202647120208",
+        "9": "202647120209",
+        "10": "202647120210",
+        "11": "202647120211",
+        "12": "202647120212"
+      }
+    },
+    "50": {
+      "name": "園田",
+      "type": "NAR",
+      "race_id_map": {
+        "1": "202650120201",
+        "2": "202650120202",
+        "3": "202650120203",
+        "4": "202650120204",
+        "5": "202650120205",
+        "6": "202650120206",
+        "7": "202650120207",
+        "8": "202650120208",
+        "9": "202650120209",
+        "10": "202650120210",
+        "11": "202650120211",
+        "12": "202650120212"
+      }
+    }
+  }
 }
