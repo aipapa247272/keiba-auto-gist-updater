@@ -1,0 +1,92 @@
+{
+  "ymd": "20261203",
+  "generated_at": "2026-12-03 15:47:30",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 5,
+    "hit_count": 1,
+    "miss_count": 4,
+    "hit_rate": 20.0,
+    "total_investment": 5500,
+    "total_payout": 59030,
+    "net_profit": 53530,
+    "recovery_rate": 1073.3
+  },
+  "details": [
+    {
+      "race_id": "202644120310",
+      "race_name": "シトリン特別競走(C1)",
+      "venue": "大井",
+      "prediction_type": "recommend",
+      "investment": 2200,
+      "combo_count": 22,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.9,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2200,
+      "reason": "不的中 (実際: 5-11-8, 22点中)"
+    },
+    {
+      "race_id": "202650120305",
+      "race_name": "HUK企画☆不撓不屈スプリントC3",
+      "venue": "園田",
+      "prediction_type": "recommend",
+      "investment": 2100,
+      "combo_count": 21,
+      "per_bet_investment": 100,
+      "synthetic_odds": 5.45,
+      "hit": true,
+      "hit_type": "三連複",
+      "payout": 59030,
+      "profit": 56930,
+      "reason": "的中 6-9-7"
+    },
+    {
+      "race_id": "202644120307",
+      "race_name": "C2六七八(C2七)",
+      "venue": "大井",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.1,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 10-2-9, 4点中)"
+    },
+    {
+      "race_id": "202647120312",
+      "race_name": "下呂温泉特別(C)",
+      "venue": "笠松",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.0,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 7-6-5, 4点中)"
+    },
+    {
+      "race_id": "202650120308",
+      "race_name": "C1",
+      "venue": "園田",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.75,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 2-5-3, 4点中)"
+    }
+  ]
+}
