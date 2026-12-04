@@ -1,7 +1,7 @@
 {
   "date": "2026/12/05",
   "ymd": "20261205",
-  "generated_at": "2026-12-04 21:39:54",
+  "generated_at": "2026-12-04 21:58:30",
   "total_races": 2,
   "hit_count": 0,
   "miss_count": 0,
@@ -143,8 +143,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "スローペース"
+      "track_condition": ""
     },
     {
       "race_id": "202607040109",
@@ -250,8 +249,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     }
   ]
 }
