@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-05 02:13:24",
-  "base_ymd": "20261205",
+  "generated_at": "2026-12-05 21:27:33",
+  "base_ymd": "20261206",
   "lookback_days": 14,
-  "latest_complete_ymd": "20261203",
+  "latest_complete_ymd": "20261205",
   "complete_dates": [
+    "20261205",
     "20261203",
     "20261202",
     "20261201",
@@ -14,10 +15,10 @@
     "20261126",
     "20261125",
     "20261124",
-    "20261123",
-    "20261122"
+    "20261123"
   ],
   "partial_dates": [
+    "20261205",
     "20261203",
     "20261202",
     "20261201",
@@ -27,37 +28,61 @@
     "20261127",
     "20261126",
     "20261125",
-    "20261124",
-    "20261122"
+    "20261124"
   ],
   "unresolved_dates": [
-    "20261205"
+    "20261206"
   ],
   "rows": [
     {
-      "ymd": "20261205",
+      "ymd": "20261206",
       "has_predictions": true,
       "had_result_before": true,
       "refetched": true,
       "fetch_rc": 0,
       "status_before": {
-        "ymd": "20261205",
-        "total_races": 2,
+        "ymd": "20261206",
+        "total_races": 3,
         "hit_count": 0,
         "miss_count": 0,
-        "unavailable_count": 2,
+        "unavailable_count": 3,
         "total_profit": 0
       },
       "status_after": {
-        "ymd": "20261205",
-        "total_races": 2,
+        "ymd": "20261206",
+        "total_races": 3,
         "hit_count": 0,
         "miss_count": 0,
-        "unavailable_count": 2,
+        "unavailable_count": 3,
         "total_profit": 0
       },
       "is_complete": false,
       "is_partial": false
+    },
+    {
+      "ymd": "20261205",
+      "has_predictions": true,
+      "had_result_before": true,
+      "refetched": false,
+      "fetch_rc": null,
+      "status_before": {
+        "ymd": "20261205",
+        "total_races": 2,
+        "hit_count": 1,
+        "miss_count": 1,
+        "unavailable_count": 0,
+        "total_profit": -260
+      },
+      "status_after": {
+        "ymd": "20261205",
+        "total_races": 2,
+        "hit_count": 1,
+        "miss_count": 1,
+        "unavailable_count": 0,
+        "total_profit": -260
+      },
+      "is_complete": true,
+      "is_partial": true
     },
     {
       "ymd": "20261204",
@@ -342,31 +367,6 @@
       },
       "is_complete": true,
       "is_partial": false
-    },
-    {
-      "ymd": "20261122",
-      "has_predictions": true,
-      "had_result_before": true,
-      "refetched": false,
-      "fetch_rc": null,
-      "status_before": {
-        "ymd": "20261122",
-        "total_races": 2,
-        "hit_count": 0,
-        "miss_count": 2,
-        "unavailable_count": 0,
-        "total_profit": -800
-      },
-      "status_after": {
-        "ymd": "20261122",
-        "total_races": 2,
-        "hit_count": 0,
-        "miss_count": 2,
-        "unavailable_count": 0,
-        "total_profit": -800
-      },
-      "is_complete": true,
-      "is_partial": true
     }
   ]
 }

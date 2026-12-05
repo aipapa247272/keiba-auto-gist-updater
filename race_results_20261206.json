@@ -1,0 +1,366 @@
+{
+  "date": "2026/12/06",
+  "ymd": "20261206",
+  "generated_at": "2026-12-05 21:27:33",
+  "total_races": 3,
+  "hit_count": 0,
+  "miss_count": 0,
+  "unavailable_count": 3,
+  "no_pred_count": 0,
+  "valid_races": 0,
+  "total_investment": 0,
+  "total_return": 0,
+  "total_profit": 0,
+  "hit_rate": 0,
+  "recovery_rate": 0,
+  "summary_by_type": {
+    "recommend": {
+      "label": "推奨",
+      "total_races": 0,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    },
+    "reference": {
+      "label": "参考",
+      "total_races": 3,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    }
+  },
+  "races": [
+    {
+      "race_id": "202609050209",
+      "venue": "阪神",
+      "race_num": "09",
+      "race_name": "豊中特別",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.19,
+      "score_tier": "",
+      "distance": 1800,
+      "track": "芝",
+      "start_time": "14:00",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 7,
+            "馬名": "グレーヌドジョワ",
+            "人気": null,
+            "補正後スコア": 68.5
+          },
+          {
+            "馬番": 3,
+            "馬名": "ハイディージェン",
+            "人気": null,
+            "補正後スコア": 68.5
+          },
+          {
+            "馬番": 2,
+            "馬名": "ユメハハテシナク",
+            "人気": null,
+            "補正後スコア": 67.5
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 8,
+            "馬名": "シャドウマスター",
+            "人気": null
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 4,
+            "馬名": "スナークピカソ",
+            "人気": null
+          },
+          {
+            "馬番": 6,
+            "馬名": "ウインリベラシオン",
+            "人気": null
+          },
+          {
+            "馬番": 1,
+            "馬名": "バガン",
+            "人気": null
+          }
+        ],
+        "合成オッズ": 2.19,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            7,
+            3,
+            2
+          ],
+          [
+            7,
+            3,
+            8
+          ],
+          [
+            7,
+            2,
+            8
+          ],
+          [
+            3,
+            2,
+            8
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "7-3-2",
+        "7-3-8",
+        "7-2-8",
+        "3-2-8"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
+    },
+    {
+      "race_id": "202607040210",
+      "venue": "中京",
+      "race_num": "10",
+      "race_name": "志摩特別",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.01,
+      "score_tier": "",
+      "distance": 1600,
+      "track": "芝",
+      "start_time": "15:00",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 11,
+            "馬名": "キスアンドクライ",
+            "人気": null,
+            "補正後スコア": 74.5
+          },
+          {
+            "馬番": 1,
+            "馬名": "ストップザタイム",
+            "人気": null,
+            "補正後スコア": 74.5
+          },
+          {
+            "馬番": 6,
+            "馬名": "ミッキースターダム",
+            "人気": null,
+            "補正後スコア": 67.5
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 4,
+            "馬名": "デイジー",
+            "人気": null
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 2,
+            "馬名": "フミサウンド",
+            "人気": null
+          },
+          {
+            "馬番": 8,
+            "馬名": "タマモジャスミン",
+            "人気": null
+          },
+          {
+            "馬番": 14,
+            "馬名": "イージーライダー",
+            "人気": null
+          }
+        ],
+        "合成オッズ": 2.01,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            11,
+            1,
+            6
+          ],
+          [
+            11,
+            1,
+            4
+          ],
+          [
+            11,
+            6,
+            4
+          ],
+          [
+            1,
+            6,
+            4
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "11-1-6",
+        "11-1-4",
+        "11-6-4",
+        "1-6-4"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
+    },
+    {
+      "race_id": "202607040211",
+      "venue": "中京",
+      "race_num": "11",
+      "race_name": "チャンピオンズC",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.06,
+      "score_tier": "",
+      "distance": 1800,
+      "track": "ダ",
+      "start_time": "15:40",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 12,
+            "馬名": "ウィルソンテソーロ",
+            "人気": null,
+            "補正後スコア": 72.75
+          },
+          {
+            "馬番": 4,
+            "馬名": "パイロマンサー",
+            "人気": null,
+            "補正後スコア": 71.4
+          },
+          {
+            "馬番": 5,
+            "馬名": "シルバーレシオ",
+            "人気": null,
+            "補正後スコア": 71.4
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 8,
+            "馬名": "ペリエール",
+            "人気": null
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 13,
+            "馬名": "ダブルハートボンド",
+            "人気": null
+          },
+          {
+            "馬番": 6,
+            "馬名": "カズタンジャー",
+            "人気": null
+          },
+          {
+            "馬番": 7,
+            "馬名": "ラムジェット",
+            "人気": null
+          }
+        ],
+        "合成オッズ": 2.06,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            12,
+            4,
+            5
+          ],
+          [
+            12,
+            4,
+            8
+          ],
+          [
+            12,
+            5,
+            8
+          ],
+          [
+            4,
+            5,
+            8
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "12-4-5",
+        "12-4-8",
+        "12-5-8",
+        "4-5-8"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": "",
+      "predicted_pace": "スローペース"
+    }
+  ]
+}
