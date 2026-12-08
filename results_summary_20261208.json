@@ -1,6 +1,6 @@
 {
   "ymd": "20261208",
-  "generated_at": "2026-12-08 05:59:41",
+  "generated_at": "2026-12-08 06:44:10",
   "logic_version": "v12",
   "summary": {
     "total_races": 3,
@@ -26,7 +26,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -2100,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 3-2-4, 21点中)"
     },
     {
       "race_id": "202643120806",
