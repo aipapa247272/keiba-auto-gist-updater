@@ -1,0 +1,62 @@
+{
+  "ymd": "20261208",
+  "generated_at": "2026-12-08 03:07:21",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 3,
+    "hit_count": 0,
+    "miss_count": 3,
+    "hit_rate": 0.0,
+    "total_investment": 6500,
+    "total_payout": 0,
+    "net_profit": -6500,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202636120809",
+      "race_name": "C1三組",
+      "venue": "水沢",
+      "prediction_type": "recommend",
+      "investment": 2100,
+      "combo_count": 21,
+      "per_bet_investment": 100,
+      "synthetic_odds": 8.1,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2100,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202643120806",
+      "race_name": "C2二三四ウ(C2三)",
+      "venue": "船橋",
+      "prediction_type": "recommend",
+      "investment": 2300,
+      "combo_count": 23,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.6,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2300,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202643120812",
+      "race_name": "好機到来特別(A2)",
+      "venue": "船橋",
+      "prediction_type": "recommend",
+      "investment": 2100,
+      "combo_count": 21,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.65,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2100,
+      "reason": "着順データなし"
+    }
+  ]
+}
