@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 01:42:53",
+  "generated_at": "2026-12-09 03:06:19",
   "base_ymd": "20261209",
   "lookback_days": 14,
   "latest_complete_ymd": "20261208",
@@ -18,6 +18,7 @@
     "20261126"
   ],
   "partial_dates": [
+    "20261209",
     "20261208",
     "20261207",
     "20261206",
@@ -31,9 +32,7 @@
     "20261127",
     "20261126"
   ],
-  "unresolved_dates": [
-    "20261209"
-  ],
+  "unresolved_dates": [],
   "rows": [
     {
       "ymd": "20261209",
@@ -45,20 +44,20 @@
         "ymd": "20261209",
         "total_races": 13,
         "hit_count": 0,
-        "miss_count": 0,
-        "unavailable_count": 13,
-        "total_profit": 0
+        "miss_count": 1,
+        "unavailable_count": 12,
+        "total_profit": -2100
       },
       "status_after": {
         "ymd": "20261209",
         "total_races": 13,
         "hit_count": 0,
-        "miss_count": 0,
-        "unavailable_count": 13,
-        "total_profit": 0
+        "miss_count": 1,
+        "unavailable_count": 12,
+        "total_profit": -2100
       },
       "is_complete": false,
-      "is_partial": false
+      "is_partial": true
     },
     {
       "ymd": "20261208",
