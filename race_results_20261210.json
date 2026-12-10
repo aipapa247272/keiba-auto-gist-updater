@@ -1,7 +1,7 @@
 {
   "date": "2026/12/10",
   "ymd": "20261210",
-  "generated_at": "2026-12-10 05:01:55",
+  "generated_at": "2026-12-10 05:15:47",
   "total_races": 8,
   "hit_count": 1,
   "miss_count": 0,
@@ -343,7 +343,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ミドルペース"
     },
     {
       "race_id": "202648121002",
@@ -653,7 +654,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202643121002",
@@ -759,7 +761,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ミドルペース"
     },
     {
       "race_id": "202643121005",
@@ -865,7 +868,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "スローペース"
     },
     {
       "race_id": "202643121011",
@@ -971,7 +975,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202648121005",
@@ -1078,7 +1083,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202648121011",
@@ -1184,7 +1190,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "スローペース"
     },
     {
       "race_id": "202650121007",
@@ -1456,7 +1463,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "ハイペース"
     }
   ]
 }
