@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 06:11:38",
+  "generated_at": "2026-12-10 07:18:16",
   "base_ymd": "20261210",
   "lookback_days": 14,
   "latest_complete_ymd": "20261209",
@@ -43,18 +43,18 @@
       "status_before": {
         "ymd": "20261210",
         "total_races": 8,
-        "hit_count": 2,
+        "hit_count": 4,
         "miss_count": 0,
-        "unavailable_count": 6,
-        "total_profit": 11880
+        "unavailable_count": 4,
+        "total_profit": 11310
       },
       "status_after": {
         "ymd": "20261210",
         "total_races": 8,
-        "hit_count": 2,
+        "hit_count": 4,
         "miss_count": 0,
-        "unavailable_count": 6,
-        "total_profit": 11880
+        "unavailable_count": 4,
+        "total_profit": 11310
       },
       "is_complete": false,
       "is_partial": true
