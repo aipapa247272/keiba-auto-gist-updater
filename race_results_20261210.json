@@ -1,29 +1,29 @@
 {
   "date": "2026/12/10",
   "ymd": "20261210",
-  "generated_at": "2026-12-10 05:15:47",
+  "generated_at": "2026-12-10 05:57:50",
   "total_races": 8,
-  "hit_count": 1,
+  "hit_count": 2,
   "miss_count": 0,
-  "unavailable_count": 7,
+  "unavailable_count": 6,
   "no_pred_count": 0,
-  "valid_races": 1,
-  "total_investment": 400,
-  "total_return": 1630,
-  "total_profit": 1230,
+  "valid_races": 2,
+  "total_investment": 2700,
+  "total_return": 14580,
+  "total_profit": 11880,
   "hit_rate": 100.0,
-  "recovery_rate": 407.5,
+  "recovery_rate": 540.0,
   "summary_by_type": {
     "recommend": {
       "label": "推奨",
       "total_races": 2,
-      "hit_count": 0,
-      "valid_races": 0,
-      "total_investment": 0,
-      "total_return": 0,
-      "total_profit": 0,
-      "hit_rate": 0,
-      "recovery_rate": 0
+      "hit_count": 1,
+      "valid_races": 1,
+      "total_investment": 2300,
+      "total_return": 12950,
+      "total_profit": 10650,
+      "hit_rate": 100.0,
+      "recovery_rate": 563.0
     },
     "reference": {
       "label": "参考",
@@ -343,8 +343,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ミドルペース"
+      "track_condition": ""
     },
     {
       "race_id": "202648121002",
@@ -615,7 +614,7 @@
           "旧_買い目タイプ": "三連複フォーメーション(スコア順)"
         }
       },
-      "status": "結果取得不可",
+      "status": "的中",
       "predicted": [
         "3-7-10",
         "7-8-10",
@@ -641,21 +640,195 @@
         "7-8-11",
         "6-7-8"
       ],
-      "actual": [],
-      "hit": false,
+      "actual": [
+        "3-10-1"
+      ],
+      "result_sanrenpuku": "3-10-1",
+      "payout_sanrenpuku": 12950,
+      "hit": true,
+      "payout_missing": false,
       "investment": 2300,
       "per_bet_investment": 100,
-      "return": 0,
-      "profit": 0,
-      "aggregate_excluded": true,
-      "payouts": {},
-      "horse_weights": [],
-      "all_horses_result": [],
-      "race_verification": {},
-      "virtual_bets_result": {},
-      "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "return": 12950,
+      "profit": 10650,
+      "payouts": {
+        "単勝": 1200,
+        "複勝": 190,
+        "枠連": 1080,
+        "馬連": 7210,
+        "ワイド": 1140,
+        "馬単": 16050,
+        "三連複": 12950,
+        "三連単": 112430
+      },
+      "horse_weights": [
+        {
+          "rank": 1,
+          "horse_number": "3",
+          "weight": "478(+2)"
+        },
+        {
+          "rank": 2,
+          "horse_number": "10",
+          "weight": "470(-3)"
+        },
+        {
+          "rank": 3,
+          "horse_number": "1",
+          "weight": "467(+1)"
+        }
+      ],
+      "all_horses_result": [
+        {
+          "馬番": "3",
+          "着順": 1,
+          "人気": 6,
+          "馬名": "ココアプローズ",
+          "馬体重": "478(+2)",
+          "DASスコア": 74.75,
+          "役割": "軸"
+        },
+        {
+          "馬番": "10",
+          "着順": 2,
+          "人気": 5,
+          "馬名": "タマモパルファン",
+          "馬体重": "470(-3)",
+          "DASスコア": 74.5,
+          "役割": "軸"
+        },
+        {
+          "馬番": "1",
+          "着順": 3,
+          "人気": 4,
+          "馬名": "コンフィグシス",
+          "馬体重": "467(+1)",
+          "DASスコア": 80.35,
+          "役割": "軸"
+        },
+        {
+          "馬番": "2",
+          "着順": 4,
+          "人気": 7,
+          "馬名": "フィアスゲイル",
+          "馬体重": "474(-6)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "5",
+          "着順": 5,
+          "人気": 2,
+          "馬名": "モータリゼーション",
+          "馬体重": "519(-2)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "9",
+          "着順": 6,
+          "人気": 3,
+          "馬名": "アルタティール",
+          "馬体重": "420(-3)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "8",
+          "着順": 7,
+          "人気": 9,
+          "馬名": "ビアーレ",
+          "馬体重": "425(+1)",
+          "DASスコア": 79.4,
+          "役割": "相手"
+        },
+        {
+          "馬番": "11",
+          "着順": 8,
+          "人気": 1,
+          "馬名": "ドゥブルヴェ",
+          "馬体重": "477(0)",
+          "DASスコア": 53.25,
+          "役割": "相手"
+        },
+        {
+          "馬番": "4",
+          "着順": 9,
+          "人気": 10,
+          "馬名": "ミワクノホウショウ",
+          "馬体重": "482(-5)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "6",
+          "着順": 10,
+          "人気": 8,
+          "馬名": "アンヴデット",
+          "馬体重": "405(+1)",
+          "DASスコア": 47.0,
+          "役割": "相手"
+        },
+        {
+          "馬番": "7",
+          "着順": 11,
+          "人気": 11,
+          "馬名": "マクタン",
+          "馬体重": "491(+2)",
+          "DASスコア": 27.0,
+          "役割": "相手"
+        }
+      ],
+      "race_verification": {
+        "axis_best_rank": 1,
+        "axis_in_top3": true,
+        "93rule_pop_in_top3_count": 0,
+        "93rule_pop_in_top3_rate": 0.0,
+        "score_top1_rank": 3,
+        "score_top2_rank": 7,
+        "score_top1_in_top3": true,
+        "predicted_in_top3_count": 3,
+        "unpredicted_in_top3_count": 0,
+        "miss_pattern": "的中",
+        "winner_popularity": 6,
+        "is_upset": true,
+        "predicted_synthetic_odds": 7.65,
+        "actual_payout": 12950,
+        "odds_ratio": 16.928,
+        "opponent_in_top3_count": 0
+      },
+      "virtual_bets_result": {
+        "複勝_軸1": {
+          "type": "複勝",
+          "投資": 300,
+          "払戻": 570,
+          "収支": 270,
+          "的中": true
+        },
+        "複勝_軸2": {
+          "type": "複勝",
+          "投資": 300,
+          "払戻": 570,
+          "収支": 270,
+          "的中": true
+        },
+        "ワイド_軸1-2": {
+          "type": "ワイド",
+          "投資": 500,
+          "払戻": 5700,
+          "収支": 5200,
+          "的中": true
+        },
+        "馬連_軸1-2": {
+          "type": "馬連",
+          "投資": 500,
+          "払戻": 36050,
+          "収支": 35550,
+          "的中": true
+        }
+      },
+      "weather": "雨",
+      "track_condition": "重"
     },
     {
       "race_id": "202643121002",
@@ -761,8 +934,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ミドルペース"
+      "track_condition": ""
     },
     {
       "race_id": "202643121005",
@@ -868,8 +1040,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "スローペース"
+      "track_condition": ""
     },
     {
       "race_id": "202643121011",
@@ -975,8 +1146,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     },
     {
       "race_id": "202648121005",
@@ -1083,8 +1253,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     },
     {
       "race_id": "202648121011",
@@ -1190,8 +1359,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "スローペース"
+      "track_condition": ""
     },
     {
       "race_id": "202650121007",
@@ -1463,8 +1631,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍",
-      "predicted_pace": "ハイペース"
+      "track_condition": "稍"
     }
   ]
 }
