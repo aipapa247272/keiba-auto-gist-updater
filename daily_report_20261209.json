@@ -1,20 +1,39 @@
 {
   "report_type": "daily",
-  "target_date": "2026-12-09",
-  "generated_at": "2026-12-09 01:28:58",
+  "target_date": "20261209",
+  "generated_at": "2026-12-10 04:15:49",
   "summary": {
-    "total_races": 3,
+    "total_races": 13,
     "hits": 0,
-    "misses": 3,
+    "misses": 13,
     "hit_rate": 0.0,
-    "total_investment": 6500,
+    "total_investment": 11000,
     "total_payout": 0,
-    "profit": -6500,
+    "profit": -11000,
     "recovery_rate": 0.0
   },
   "race_analysis": [
     {
-      "race_id": "202636120809",
+      "race_id": "202648120910",
+      "venue": "名古屋",
+      "race_number": "",
+      "is_hit": false,
+      "investment": 2100,
+      "payout": 0,
+      "profit": -2100,
+      "num_horses": 0,
+      "track": "ダ",
+      "distance": 1500,
+      "turbulence": "中",
+      "predicted_pace": "ミドルペース",
+      "axis_runstyles": [
+        "不明",
+        "不明"
+      ],
+      "hole_count": 5
+    },
+    {
+      "race_id": "202636120902",
       "venue": "水沢",
       "race_number": "",
       "is_hit": false,
@@ -33,36 +52,16 @@
       "hole_count": 5
     },
     {
-      "race_id": "202643120806",
-      "venue": "船橋",
+      "race_id": "202650120904",
+      "venue": "園田",
       "race_number": "",
       "is_hit": false,
-      "investment": 2300,
+      "investment": 2200,
       "payout": 0,
-      "profit": -2300,
+      "profit": -2200,
       "num_horses": 0,
       "track": "ダ",
-      "distance": 1200,
-      "turbulence": "中",
-      "predicted_pace": "ミドルペース",
-      "axis_runstyles": [
-        "不明",
-        "不明",
-        "不明"
-      ],
-      "hole_count": 4
-    },
-    {
-      "race_id": "202643120812",
-      "venue": "船橋",
-      "race_number": "",
-      "is_hit": false,
-      "investment": 2100,
-      "payout": 0,
-      "profit": -2100,
-      "num_horses": 0,
-      "track": "ダ",
-      "distance": 1700,
+      "distance": 1400,
       "turbulence": "中",
       "predicted_pace": "ミドルペース",
       "axis_runstyles": [
@@ -75,12 +74,12 @@
   "performance_by_segment": {
     "by_num_horses": {
       "0": {
-        "races": 3,
+        "races": 13,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 6500,
+        "investment": 11000,
         "payout": 0,
-        "profit": -6500,
+        "profit": -11000,
         "recovery_rate": 0.0
       }
     },
@@ -89,29 +88,20 @@
         "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 6500,
+        "investment": 6400,
         "payout": 0,
-        "profit": -6500,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     },
     "by_distance_category": {
       "マイル": {
-        "races": 2,
+        "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 4200,
+        "investment": 6400,
         "payout": 0,
-        "profit": -4200,
-        "recovery_rate": 0.0
-      },
-      "短距離": {
-        "races": 1,
-        "hits": 0,
-        "hit_rate": 0.0,
-        "investment": 2300,
-        "payout": 0,
-        "profit": -2300,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     },
@@ -120,49 +110,58 @@
         "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 6500,
+        "investment": 6400,
         "payout": 0,
-        "profit": -6500,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     },
     "by_venue": {
-      "水沢": {
-        "races": 1,
+      "名古屋": {
+        "races": 5,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 2100,
+        "investment": 4300,
         "payout": 0,
-        "profit": -2100,
+        "profit": -4300,
+        "recovery_rate": 0.0
+      },
+      "水沢": {
+        "races": 3,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 2900,
+        "payout": 0,
+        "profit": -2900,
+        "recovery_rate": 0.0
+      },
+      "園田": {
+        "races": 3,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 3000,
+        "payout": 0,
+        "profit": -3000,
         "recovery_rate": 0.0
       },
       "船橋": {
         "races": 2,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 4400,
+        "investment": 800,
         "payout": 0,
-        "profit": -4400,
+        "profit": -800,
         "recovery_rate": 0.0
       }
     },
     "by_hole_count": {
       "5": {
-        "races": 2,
+        "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 4200,
+        "investment": 6400,
         "payout": 0,
-        "profit": -4200,
-        "recovery_rate": 0.0
-      },
-      "4": {
-        "races": 1,
-        "hits": 0,
-        "hit_rate": 0.0,
-        "investment": 2300,
-        "payout": 0,
-        "profit": -2300,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     }
@@ -172,13 +171,13 @@
       "races": 3,
       "hits": 0,
       "hit_rate": 0.0,
-      "investment": 6500,
+      "investment": 6400,
       "payout": 0,
-      "profit": -6500,
+      "profit": -6400,
       "recovery_rate": 0.0,
       "axis_runstyle_performance": {
         "不明": {
-          "races": 7,
+          "races": 6,
           "hits": 0,
           "hit_rate": 0.0
         }
