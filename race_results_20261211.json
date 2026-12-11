@@ -1,7 +1,7 @@
 {
   "date": "2026/12/11",
   "ymd": "20261211",
-  "generated_at": "2026-12-11 07:49:07",
+  "generated_at": "2026-12-11 08:03:12",
   "total_races": 9,
   "hit_count": 2,
   "miss_count": 6,
@@ -340,7 +340,8 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202646121103",
@@ -584,7 +585,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不"
+      "track_condition": "不",
+      "predicted_pace": "スローペース"
     },
     {
       "race_id": "202648121101",
@@ -856,7 +858,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不"
+      "track_condition": "不",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202648121107",
@@ -1159,7 +1162,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不"
+      "track_condition": "不",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202648121108",
@@ -1471,7 +1475,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "重"
+      "track_condition": "重",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202650121105",
@@ -1743,7 +1748,8 @@
         }
       },
       "weather": "晴",
-      "track_condition": "重"
+      "track_condition": "重",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202650121108",
@@ -2015,7 +2021,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "スローペース"
     },
     {
       "race_id": "202650121111",
@@ -2287,7 +2294,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202650121112",
@@ -2445,6 +2453,69 @@
           "馬体重": "432(-4)",
           "DASスコア": null,
           "役割": "予測外"
+        },
+        {
+          "馬番": "4",
+          "着順": 4,
+          "人気": 5,
+          "馬名": "マジックタッチ",
+          "馬体重": "537(-8)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "2",
+          "着順": 5,
+          "人気": 8,
+          "馬名": "チーフインザスカイ",
+          "馬体重": "455(+4)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "6",
+          "着順": 6,
+          "人気": 9,
+          "馬名": "スマートイデアル",
+          "馬体重": "400(-8)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "10",
+          "着順": 7,
+          "人気": 6,
+          "馬名": "ヤマニンコルザ",
+          "馬体重": "453(-3)",
+          "DASスコア": null,
+          "役割": "相手"
+        },
+        {
+          "馬番": "1",
+          "着順": 8,
+          "人気": 10,
+          "馬名": "ロケットバディー",
+          "馬体重": "434(+4)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "5",
+          "着順": 9,
+          "人気": 4,
+          "馬名": "ヒマラヤミュサ",
+          "馬体重": "459(-2)",
+          "DASスコア": null,
+          "役割": "軸"
+        },
+        {
+          "馬番": "7",
+          "着順": 10,
+          "人気": 7,
+          "馬名": "モズヴイ",
+          "馬体重": "457(-2)",
+          "DASスコア": null,
+          "役割": "予測外"
         }
       ],
       "race_verification": {
@@ -2496,7 +2567,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "ハイペース"
     }
   ]
 }
