@@ -144,7 +144,7 @@ jobs:
             REPORT_FILE=$(ls -1t daily_report_*.json 2>/dev/null | head -n 1)
             if [ -n "${REPORT_FILE}" ]; then
               TARGET_REPORT="daily_report_${LATEST_COMPLETE}.json"
-              cp "${REPORT_FILE}" "${TARGET_REPORT}"
+              if [ ! "${REPORT_FILE}" -ef "${TARGET_REPORT}" ]; then cp "${REPORT_FILE}" "${TARGET_REPORT}"; fi
               echo "✅ ${TARGET_REPORT} を更新"
             fi
           fi
