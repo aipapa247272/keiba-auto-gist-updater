@@ -1,29 +1,29 @@
 {
   "date": "2026/12/11",
   "ymd": "20261211",
-  "generated_at": "2026-12-11 10:03:39",
+  "generated_at": "2026-12-12 06:28:41",
   "total_races": 9,
   "hit_count": 2,
-  "miss_count": 6,
-  "unavailable_count": 1,
+  "miss_count": 7,
+  "unavailable_count": 0,
   "no_pred_count": 0,
-  "valid_races": 8,
-  "total_investment": 3200,
+  "valid_races": 9,
+  "total_investment": 5300,
   "total_return": 6860,
-  "total_profit": 3660,
-  "hit_rate": 25.0,
-  "recovery_rate": 214.4,
+  "total_profit": 1560,
+  "hit_rate": 22.2,
+  "recovery_rate": 129.4,
   "summary_by_type": {
     "recommend": {
       "label": "推奨",
       "total_races": 1,
       "hit_count": 0,
-      "valid_races": 0,
-      "total_investment": 0,
+      "valid_races": 1,
+      "total_investment": 2100,
       "total_return": 0,
-      "total_profit": 0,
-      "hit_rate": 0,
-      "recovery_rate": 0
+      "total_profit": -2100,
+      "hit_rate": 0.0,
+      "recovery_rate": 0.0
     },
     "reference": {
       "label": "参考",
@@ -303,7 +303,7 @@
           "旧_買い目タイプ": "三連複フォーメーション(スコア順)"
         }
       },
-      "status": "結果取得不可",
+      "status": "不的中",
       "predicted": [
         "2-6-9",
         "2-8-9",
@@ -327,21 +327,205 @@
         "6-8-12",
         "6-8-9"
       ],
-      "actual": [],
+      "actual": [
+        "8-3-2"
+      ],
+      "result_sanrenpuku": "8-3-2",
+      "payout_sanrenpuku": 2990,
       "hit": false,
+      "payout_missing": false,
       "investment": 2100,
       "per_bet_investment": 100,
       "return": 0,
-      "profit": 0,
-      "aggregate_excluded": true,
-      "payouts": {},
-      "horse_weights": [],
-      "all_horses_result": [],
-      "race_verification": {},
-      "virtual_bets_result": {},
-      "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "profit": -2100,
+      "payouts": {
+        "単勝": 300,
+        "複勝": 130,
+        "枠連": 990,
+        "馬連": 910,
+        "ワイド": 280,
+        "枠単": 2170,
+        "馬単": 1820,
+        "三連複": 2990,
+        "三連単": 12460
+      },
+      "horse_weights": [
+        {
+          "rank": 1,
+          "horse_number": "8",
+          "weight": "472(+9)"
+        },
+        {
+          "rank": 2,
+          "horse_number": "3",
+          "weight": "515(-1)"
+        },
+        {
+          "rank": 3,
+          "horse_number": "2",
+          "weight": "554(-6)"
+        }
+      ],
+      "all_horses_result": [
+        {
+          "馬番": "8",
+          "着順": 1,
+          "人気": 1,
+          "馬名": "トウショウクラウド",
+          "馬体重": "472(+9)",
+          "DASスコア": 52.0,
+          "役割": "相手"
+        },
+        {
+          "馬番": "3",
+          "着順": 2,
+          "人気": 4,
+          "馬名": "インペリアルモート",
+          "馬体重": "515(-1)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "2",
+          "着順": 3,
+          "人気": 3,
+          "馬名": "ビスクウィザード",
+          "馬体重": "554(-6)",
+          "DASスコア": 81.0,
+          "役割": "軸"
+        },
+        {
+          "馬番": "11",
+          "着順": 4,
+          "人気": 5,
+          "馬名": "テイコク",
+          "馬体重": "540(-5)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "10",
+          "着順": 5,
+          "人気": 7,
+          "馬名": "ハクサンミラクル",
+          "馬体重": "491(+2)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "7",
+          "着順": 6,
+          "人気": 12,
+          "馬名": "シスターアクト",
+          "馬体重": "502(-1)",
+          "DASスコア": 31.0,
+          "役割": "相手"
+        },
+        {
+          "馬番": "4",
+          "着順": 7,
+          "人気": 2,
+          "馬名": "マリアディオーサ",
+          "馬体重": "453(0)",
+          "DASスコア": 76.15,
+          "役割": "軸"
+        },
+        {
+          "馬番": "1",
+          "着順": 8,
+          "人気": 8,
+          "馬名": "ガルムキャット",
+          "馬体重": "440(-1)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "5",
+          "着順": 9,
+          "人気": 9,
+          "馬名": "スナドケイ",
+          "馬体重": "513(+9)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "6",
+          "着順": 10,
+          "人気": 6,
+          "馬名": "エルオレンス",
+          "馬体重": "501(-6)",
+          "DASスコア": 41.0,
+          "役割": "相手"
+        },
+        {
+          "馬番": "9",
+          "着順": 11,
+          "人気": 10,
+          "馬名": "フェイマスダンディ",
+          "馬体重": "491(-13)",
+          "DASスコア": 38.0,
+          "役割": "相手"
+        },
+        {
+          "馬番": "12",
+          "着順": 12,
+          "人気": 11,
+          "馬名": "キャッツライズ",
+          "馬体重": "499(+2)",
+          "DASスコア": 42.0,
+          "役割": "相手"
+        }
+      ],
+      "race_verification": {
+        "axis_best_rank": 3,
+        "axis_in_top3": true,
+        "93rule_pop_in_top3_count": 2,
+        "93rule_pop_in_top3_rate": 66.7,
+        "score_top1_rank": 3,
+        "score_top2_rank": 7,
+        "score_top1_in_top3": true,
+        "predicted_in_top3_count": 2,
+        "unpredicted_in_top3_count": 1,
+        "miss_pattern": "穴台頭",
+        "winner_popularity": 1,
+        "is_upset": false,
+        "predicted_synthetic_odds": 6.1,
+        "actual_payout": 2990,
+        "odds_ratio": 4.902,
+        "opponent_in_top3_count": 1
+      },
+      "virtual_bets_result": {
+        "複勝_軸1": {
+          "type": "複勝",
+          "投資": 300,
+          "払戻": 390,
+          "収支": 90,
+          "的中": true
+        },
+        "複勝_軸2": {
+          "type": "複勝",
+          "投資": 300,
+          "払戻": 0,
+          "収支": -300,
+          "的中": false
+        },
+        "ワイド_軸1-2": {
+          "type": "ワイド",
+          "投資": 500,
+          "払戻": 0,
+          "収支": -500,
+          "的中": false
+        },
+        "馬連_軸1-2": {
+          "type": "馬連",
+          "投資": 500,
+          "払戻": 0,
+          "収支": -500,
+          "的中": false
+        }
+      },
+      "weather": "曇",
+      "track_condition": "不"
     },
     {
       "race_id": "202646121103",
@@ -585,8 +769,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不",
-      "predicted_pace": "スローペース"
+      "track_condition": "不"
     },
     {
       "race_id": "202648121101",
@@ -858,8 +1041,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不",
-      "predicted_pace": "ハイペース"
+      "track_condition": "不"
     },
     {
       "race_id": "202648121107",
@@ -1162,8 +1344,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "不",
-      "predicted_pace": "ハイペース"
+      "track_condition": "不"
     },
     {
       "race_id": "202648121108",
@@ -1475,8 +1656,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "重",
-      "predicted_pace": "ハイペース"
+      "track_condition": "重"
     },
     {
       "race_id": "202650121105",
@@ -1748,8 +1928,7 @@
         }
       },
       "weather": "晴",
-      "track_condition": "重",
-      "predicted_pace": "ハイペース"
+      "track_condition": "重"
     },
     {
       "race_id": "202650121108",
@@ -2021,8 +2200,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍",
-      "predicted_pace": "スローペース"
+      "track_condition": "稍"
     },
     {
       "race_id": "202650121111",
@@ -2294,8 +2472,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍",
-      "predicted_pace": "ハイペース"
+      "track_condition": "稍"
     },
     {
       "race_id": "202650121112",
@@ -2567,8 +2744,7 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍",
-      "predicted_pace": "ハイペース"
+      "track_condition": "稍"
     }
   ]
 }
