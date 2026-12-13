@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 06:19:38",
+  "generated_at": "2026-12-13 07:01:52",
   "overall": {
     "total_races": 995,
     "total_hits": 177,
@@ -3345,7 +3345,7 @@
     "total_verify_races": 751,
     "axis_in_top3_rate": 70.2,
     "score_top1_in_top3_rate": 33.2,
-    "93rule_avg_rate": 53.7,
+    "93rule_avg_rate": 53.6,
     "miss_pattern_distribution": {
       "軸外れ": 220,
       "穴台頭": 391,
@@ -3361,7 +3361,7 @@
         "total_verify_races": 663,
         "axis_in_top3_rate": 69.7,
         "score_top1_in_top3_rate": 33.5,
-        "93rule_avg_rate": 53.6,
+        "93rule_avg_rate": 53.5,
         "miss_pattern_distribution": {
           "的中": 112,
           "軸外れ": 197,
