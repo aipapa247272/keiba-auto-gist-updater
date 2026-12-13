@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-13 06:06:20",
+  "generated_at": "2026-12-13 06:19:38",
   "overall": {
-    "total_races": 994,
+    "total_races": 995,
     "total_hits": 177,
-    "total_investment": 1482800,
+    "total_investment": 1483200,
     "total_return": 736280,
-    "total_profit": -746520,
+    "total_profit": -746920,
     "hit_rate": 17.8,
-    "recovery_rate": 49.7
+    "recovery_rate": 49.6
   },
   "latest_logic_overall": {
     "logic_version": "v14.4",
-    "period": "2026/04/05 〜 2026/12/12",
-    "active_days": 171,
-    "races": 662,
+    "period": "2026/04/05 〜 2026/12/13",
+    "active_days": 172,
+    "races": 663,
     "hits": 112,
     "hit_rate": 16.9,
-    "investment": 671500,
+    "investment": 671900,
     "return": 473810,
-    "profit": -197690,
-    "recovery_rate": 70.6
+    "profit": -198090,
+    "recovery_rate": 70.5
   },
   "daily": [
     {
@@ -2829,20 +2829,32 @@
       "profit": 0,
       "hit_rate": 0,
       "recovery_rate": 0
+    },
+    {
+      "date": "2026/12/13",
+      "ymd": "20261213",
+      "logic_version": "v14.4",
+      "races": 1,
+      "hits": 0,
+      "investment": 400,
+      "return": 0,
+      "profit": -400,
+      "hit_rate": 0.0,
+      "recovery_rate": 0.0
     }
   ],
   "by_logic_version": [
     {
       "logic_version": "v14.4",
-      "period": "2026/04/05 〜 2026/12/12",
-      "active_days": 171,
-      "races": 662,
+      "period": "2026/04/05 〜 2026/12/13",
+      "active_days": 172,
+      "races": 663,
       "hits": 112,
       "hit_rate": 16.9,
-      "investment": 671500,
+      "investment": 671900,
       "return": 473810,
-      "profit": -197690,
-      "recovery_rate": 70.6
+      "profit": -198090,
+      "recovery_rate": 70.5
     },
     {
       "logic_version": "v14.3.1",
@@ -3154,13 +3166,13 @@
     },
     {
       "venue": "中京",
-      "races": 6,
+      "races": 7,
       "hits": 1,
-      "hit_rate": 16.7,
-      "investment": 5100,
+      "hit_rate": 14.3,
+      "investment": 5500,
       "return": 540,
-      "profit": -4560,
-      "recovery_rate": 10.6
+      "profit": -4960,
+      "recovery_rate": 9.8
     },
     {
       "venue": "函館",
@@ -3196,13 +3208,13 @@
     },
     {
       "track": "芝",
-      "races": 130,
+      "races": 131,
       "hits": 9,
       "hit_rate": 6.9,
-      "investment": 220800,
+      "investment": 221200,
       "return": 49580,
-      "profit": -171220,
-      "recovery_rate": 22.5
+      "profit": -171620,
+      "recovery_rate": 22.4
     },
     {
       "track": "不明",
@@ -3218,12 +3230,12 @@
   "by_score_tier": [
     {
       "tier": "?",
-      "races": 798,
+      "races": 799,
       "hits": 139,
       "hit_rate": 17.4,
-      "investment": 961700,
+      "investment": 962100,
       "return": 379570,
-      "profit": -582130,
+      "profit": -582530,
       "recovery_rate": 39.5
     },
     {
@@ -3260,13 +3272,13 @@
   "virtual_bets": [
     {
       "bet_type": "馬連_軸1-2",
-      "count": 913,
+      "count": 914,
       "hits": 48,
       "hit_rate": 5.3,
-      "investment": 188100,
+      "investment": 188200,
       "return": 151000,
-      "profit": -37100,
-      "recovery_rate": 80.3
+      "profit": -37200,
+      "recovery_rate": 80.2
     },
     {
       "bet_type": "複勝_軸3",
@@ -3280,33 +3292,33 @@
     },
     {
       "bet_type": "複勝_軸2",
-      "count": 913,
-      "hits": 379,
-      "hit_rate": 41.5,
-      "investment": 139700,
-      "return": 76130,
-      "profit": -63570,
-      "recovery_rate": 54.5
+      "count": 914,
+      "hits": 380,
+      "hit_rate": 41.6,
+      "investment": 139800,
+      "return": 76310,
+      "profit": -63490,
+      "recovery_rate": 54.6
     },
     {
       "bet_type": "複勝_軸1",
-      "count": 915,
-      "hits": 335,
-      "hit_rate": 36.6,
-      "investment": 140300,
-      "return": 66230,
-      "profit": -74070,
-      "recovery_rate": 47.2
+      "count": 916,
+      "hits": 336,
+      "hit_rate": 36.7,
+      "investment": 140400,
+      "return": 66410,
+      "profit": -73990,
+      "recovery_rate": 47.3
     },
     {
       "bet_type": "ワイド_軸1-2",
-      "count": 913,
-      "hits": 115,
-      "hit_rate": 12.6,
-      "investment": 188100,
-      "return": 71330,
-      "profit": -116770,
-      "recovery_rate": 37.9
+      "count": 914,
+      "hits": 116,
+      "hit_rate": 12.7,
+      "investment": 188200,
+      "return": 72900,
+      "profit": -115300,
+      "recovery_rate": 38.7
     },
     {
       "bet_type": "ワイド_軸2-3",
@@ -3330,34 +3342,34 @@
     }
   ],
   "verification_stats": {
-    "total_verify_races": 750,
-    "axis_in_top3_rate": 70.1,
+    "total_verify_races": 751,
+    "axis_in_top3_rate": 70.2,
     "score_top1_in_top3_rate": 33.2,
-    "93rule_avg_rate": 53.6,
+    "93rule_avg_rate": 53.7,
     "miss_pattern_distribution": {
       "軸外れ": 220,
-      "穴台頭": 390,
+      "穴台頭": 391,
       "的中": 127,
       "相手外れ": 13
     },
     "upset_rate": 20.9,
-    "avg_odds_ratio": 38.492,
+    "avg_odds_ratio": 38.706,
     "avg_predicted_in_top3": 1.76,
     "note": "axis_in_top3 > 50%, score_top1_in_top3 > 40%, 93rule_avg > 70% が精度改善の目安",
     "by_logic_version": {
       "v14.4": {
-        "total_verify_races": 662,
-        "axis_in_top3_rate": 69.6,
+        "total_verify_races": 663,
+        "axis_in_top3_rate": 69.7,
         "score_top1_in_top3_rate": 33.5,
-        "93rule_avg_rate": 53.5,
+        "93rule_avg_rate": 53.6,
         "miss_pattern_distribution": {
           "的中": 112,
           "軸外れ": 197,
-          "穴台頭": 340,
+          "穴台頭": 341,
           "相手外れ": 13
         },
         "upset_rate": 19.3,
-        "avg_odds_ratio": 36.444,
+        "avg_odds_ratio": 36.689,
         "avg_predicted_in_top3": 1.76,
         "note": "axis_in_top3 > 50%, score_top1_in_top3 > 40%, 93rule_avg > 70% が精度改善の目安"
       },
