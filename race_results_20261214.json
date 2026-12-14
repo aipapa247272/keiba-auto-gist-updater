@@ -1,16 +1,16 @@
 {
   "date": "2026/12/14",
   "ymd": "20261214",
-  "generated_at": "2026-12-14 06:08:39",
+  "generated_at": "2026-12-14 07:22:30",
   "total_races": 3,
   "hit_count": 0,
-  "miss_count": 1,
-  "unavailable_count": 2,
+  "miss_count": 2,
+  "unavailable_count": 1,
   "no_pred_count": 0,
-  "valid_races": 1,
-  "total_investment": 400,
+  "valid_races": 2,
+  "total_investment": 800,
   "total_return": 0,
-  "total_profit": -400,
+  "total_profit": -800,
   "hit_rate": 0.0,
   "recovery_rate": 0.0,
   "summary_by_type": {
@@ -29,10 +29,10 @@
       "label": "参考",
       "total_races": 3,
       "hit_count": 0,
-      "valid_races": 1,
-      "total_investment": 400,
+      "valid_races": 2,
+      "total_investment": 800,
       "total_return": 0,
-      "total_profit": -400,
+      "total_profit": -800,
       "hit_rate": 0.0,
       "recovery_rate": 0.0
     }
@@ -404,27 +404,202 @@
         ],
         "投資額": 400
       },
-      "status": "結果取得不可",
+      "status": "不的中",
       "predicted": [
         "11-5-10",
         "11-5-7",
         "11-10-7",
         "5-10-7"
       ],
-      "actual": [],
+      "actual": [
+        "11-5-6"
+      ],
+      "result_sanrenpuku": "11-5-6",
+      "payout_sanrenpuku": 4140,
       "hit": false,
+      "payout_missing": false,
       "investment": 400,
       "per_bet_investment": 100,
       "return": 0,
-      "profit": 0,
-      "aggregate_excluded": true,
-      "payouts": {},
-      "horse_weights": [],
-      "all_horses_result": [],
-      "race_verification": {},
-      "virtual_bets_result": {},
-      "weather": "",
-      "track_condition": "",
+      "profit": -400,
+      "payouts": {
+        "単勝": 400,
+        "複勝": 240,
+        "枠連": 880,
+        "馬連": 1320,
+        "ワイド": 450,
+        "馬単": 3200,
+        "三連複": 4140,
+        "三連単": 24020
+      },
+      "horse_weights": [
+        {
+          "rank": 1,
+          "horse_number": "11",
+          "weight": "472(+4)"
+        },
+        {
+          "rank": 2,
+          "horse_number": "5",
+          "weight": "490(+1)"
+        },
+        {
+          "rank": 3,
+          "horse_number": "6",
+          "weight": "476(+5)"
+        }
+      ],
+      "all_horses_result": [
+        {
+          "馬番": "11",
+          "着順": 1,
+          "人気": 2,
+          "馬名": "サクラマウ",
+          "馬体重": "472(+4)",
+          "DASスコア": null,
+          "役割": "軸"
+        },
+        {
+          "馬番": "5",
+          "着順": 2,
+          "人気": 5,
+          "馬名": "アーリーレッグ",
+          "馬体重": "490(+1)",
+          "DASスコア": null,
+          "役割": "軸"
+        },
+        {
+          "馬番": "6",
+          "着順": 3,
+          "人気": 7,
+          "馬名": "ラヴェイ",
+          "馬体重": "476(+5)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "7",
+          "着順": 4,
+          "人気": 3,
+          "馬名": "ボルカンバル",
+          "馬体重": "468(+7)",
+          "DASスコア": null,
+          "役割": "相手"
+        },
+        {
+          "馬番": "8",
+          "着順": 5,
+          "人気": 4,
+          "馬名": "スナイチゴールド",
+          "馬体重": "538(-3)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "1",
+          "着順": 6,
+          "人気": 1,
+          "馬名": "ナムラヴンダー",
+          "馬体重": "438(+1)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "10",
+          "着順": 7,
+          "人気": 8,
+          "馬名": "サンエントジアスタ",
+          "馬体重": "431(+3)",
+          "DASスコア": null,
+          "役割": "相手"
+        },
+        {
+          "馬番": "3",
+          "着順": 8,
+          "人気": 11,
+          "馬名": "エールプレジール",
+          "馬体重": "489(+3)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "2",
+          "着順": 9,
+          "人気": 6,
+          "馬名": "ロストボール",
+          "馬体重": "458(-5)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "9",
+          "着順": 10,
+          "人気": 9,
+          "馬名": "モンサンイルベント",
+          "馬体重": "502(+5)",
+          "DASスコア": null,
+          "役割": "予測外"
+        },
+        {
+          "馬番": "4",
+          "着順": 11,
+          "人気": 10,
+          "馬名": "ハヤブサアポチャン",
+          "馬体重": "514(+3)",
+          "DASスコア": null,
+          "役割": "予測外"
+        }
+      ],
+      "race_verification": {
+        "axis_best_rank": 1,
+        "axis_in_top3": true,
+        "93rule_pop_in_top3_count": 1,
+        "93rule_pop_in_top3_rate": 33.3,
+        "score_top1_rank": null,
+        "score_top2_rank": null,
+        "score_top1_in_top3": false,
+        "predicted_in_top3_count": 2,
+        "unpredicted_in_top3_count": 1,
+        "miss_pattern": "穴台頭",
+        "winner_popularity": 2,
+        "is_upset": false,
+        "predicted_synthetic_odds": 2.15,
+        "actual_payout": 4140,
+        "odds_ratio": 19.256,
+        "opponent_in_top3_count": 0
+      },
+      "virtual_bets_result": {
+        "複勝_軸1": {
+          "type": "複勝",
+          "投資": 100,
+          "払戻": 240,
+          "収支": 140,
+          "的中": true
+        },
+        "複勝_軸2": {
+          "type": "複勝",
+          "投資": 100,
+          "払戻": 240,
+          "収支": 140,
+          "的中": true
+        },
+        "ワイド_軸1-2": {
+          "type": "ワイド",
+          "投資": 100,
+          "払戻": 450,
+          "収支": 350,
+          "的中": true
+        },
+        "馬連_軸1-2": {
+          "type": "馬連",
+          "投資": 100,
+          "払戻": 1320,
+          "収支": 1220,
+          "的中": true
+        }
+      },
+      "weather": "曇",
+      "track_condition": "不",
       "predicted_pace": "スローペース"
     },
     {
