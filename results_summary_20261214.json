@@ -1,0 +1,62 @@
+{
+  "ymd": "20261214",
+  "generated_at": "2026-12-14 04:32:30",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 3,
+    "hit_count": 0,
+    "miss_count": 3,
+    "hit_rate": 0.0,
+    "total_investment": 1200,
+    "total_payout": 0,
+    "net_profit": -1200,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202636121401",
+      "race_name": "岩手競馬ならオッズPARK賞(C2)",
+      "venue": "水沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.85,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 4-7-2, 4点中)"
+    },
+    {
+      "race_id": "202636121409",
+      "race_name": "競馬するならオッズPARK賞(B1)",
+      "venue": "水沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.15,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202636121411",
+      "race_name": "ゴールデンジョッキーズシリーズ第1戦(B2)",
+      "venue": "水沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.45,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}
