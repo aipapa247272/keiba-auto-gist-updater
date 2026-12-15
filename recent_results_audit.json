@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-15 11:36:21",
+  "generated_at": "2026-12-15 12:11:20",
   "base_ymd": "20261215",
   "lookback_days": 14,
-  "latest_complete_ymd": "20261214",
+  "latest_complete_ymd": "20261215",
   "complete_dates": [
+    "20261215",
     "20261214",
     "20261213",
     "20261212",
@@ -37,25 +38,25 @@
       "ymd": "20261215",
       "has_predictions": true,
       "had_result_before": true,
-      "refetched": true,
-      "fetch_rc": 0,
+      "refetched": false,
+      "fetch_rc": null,
       "status_before": {
         "ymd": "20261215",
         "total_races": 5,
         "hit_count": 1,
-        "miss_count": 3,
-        "unavailable_count": 1,
-        "total_profit": -3410
+        "miss_count": 4,
+        "unavailable_count": 0,
+        "total_profit": -5710
       },
       "status_after": {
         "ymd": "20261215",
         "total_races": 5,
         "hit_count": 1,
-        "miss_count": 3,
-        "unavailable_count": 1,
-        "total_profit": -3410
+        "miss_count": 4,
+        "unavailable_count": 0,
+        "total_profit": -5710
       },
-      "is_complete": false,
+      "is_complete": true,
       "is_partial": true
     },
     {
