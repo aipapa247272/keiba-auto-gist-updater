@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15 14:46:29",
-  "base_ymd": "20261215",
+  "generated_at": "2026-12-16 06:39:59",
+  "base_ymd": "20261216",
   "lookback_days": 14,
   "latest_complete_ymd": "20261215",
   "complete_dates": [
@@ -15,8 +15,7 @@
     "20261207",
     "20261206",
     "20261205",
-    "20261203",
-    "20261202"
+    "20261203"
   ],
   "partial_dates": [
     "20261215",
@@ -29,11 +28,37 @@
     "20261207",
     "20261206",
     "20261205",
-    "20261203",
-    "20261202"
+    "20261203"
   ],
-  "unresolved_dates": [],
+  "unresolved_dates": [
+    "20261216"
+  ],
   "rows": [
+    {
+      "ymd": "20261216",
+      "has_predictions": true,
+      "had_result_before": true,
+      "refetched": true,
+      "fetch_rc": 0,
+      "status_before": {
+        "ymd": "20261216",
+        "total_races": 2,
+        "hit_count": 0,
+        "miss_count": 0,
+        "unavailable_count": 2,
+        "total_profit": 0
+      },
+      "status_after": {
+        "ymd": "20261216",
+        "total_races": 2,
+        "hit_count": 0,
+        "miss_count": 0,
+        "unavailable_count": 2,
+        "total_profit": 0
+      },
+      "is_complete": false,
+      "is_partial": false
+    },
     {
       "ymd": "20261215",
       "has_predictions": true,
@@ -339,31 +364,6 @@
         "miss_count": 4,
         "unavailable_count": 0,
         "total_profit": 53530
-      },
-      "is_complete": true,
-      "is_partial": true
-    },
-    {
-      "ymd": "20261202",
-      "has_predictions": true,
-      "had_result_before": true,
-      "refetched": false,
-      "fetch_rc": null,
-      "status_before": {
-        "ymd": "20261202",
-        "total_races": 7,
-        "hit_count": 1,
-        "miss_count": 6,
-        "unavailable_count": 0,
-        "total_profit": -8010
-      },
-      "status_after": {
-        "ymd": "20261202",
-        "total_races": 7,
-        "hit_count": 1,
-        "miss_count": 6,
-        "unavailable_count": 0,
-        "total_profit": -8010
       },
       "is_complete": true,
       "is_partial": true
