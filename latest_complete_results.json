@@ -1,7 +1,7 @@
 {
   "date": "2026/12/18",
   "ymd": "20261218",
-  "generated_at": "2026-12-18 18:47:36",
+  "generated_at": "2026-12-18 18:48:03",
   "total_races": 4,
   "hit_count": 0,
   "miss_count": 4,
@@ -336,7 +336,8 @@
         }
       },
       "weather": "晴",
-      "track_condition": "重"
+      "track_condition": "重",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202645121811",
@@ -645,7 +646,8 @@
         }
       },
       "weather": "晴",
-      "track_condition": "重"
+      "track_condition": "重",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202647121805",
@@ -898,7 +900,8 @@
         }
       },
       "weather": "晴",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "ハイペース"
     },
     {
       "race_id": "202650121812",
@@ -1188,7 +1191,8 @@
         }
       },
       "weather": "曇",
-      "track_condition": "稍"
+      "track_condition": "稍",
+      "predicted_pace": "ハイペース"
     }
   ]
 }
