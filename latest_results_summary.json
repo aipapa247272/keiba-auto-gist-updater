@@ -1,67 +1,52 @@
 {
-  "ymd": "20261217",
-  "generated_at": "2026-12-17 19:58:23",
+  "ymd": "20261218",
+  "generated_at": "2026-12-18 18:01:47",
   "logic_version": "v12",
   "summary": {
     "total_races": 4,
     "hit_count": 0,
     "miss_count": 4,
     "hit_rate": 0.0,
-    "total_investment": 3500,
+    "total_investment": 1600,
     "total_payout": 0,
-    "net_profit": -3500,
+    "net_profit": -1600,
     "recovery_rate": 0.0
   },
   "details": [
     {
-      "race_id": "202647121704",
-      "race_name": "C級セレクション",
-      "venue": "笠松",
-      "prediction_type": "recommend",
-      "investment": 2300,
-      "combo_count": 23,
-      "per_bet_investment": 100,
-      "synthetic_odds": 3.35,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -2300,
-      "reason": "不的中 (実際: 2-5-6, 23点中)"
-    },
-    {
-      "race_id": "202645121710",
-      "race_name": "YJSファイナルラウンド川崎 第3戦(C2)",
+      "race_id": "202645121809",
+      "race_name": "今まで応援ありがとうございました!賞(C1)",
       "venue": "川崎",
       "prediction_type": "reference",
       "investment": 400,
       "combo_count": 4,
       "per_bet_investment": 100,
-      "synthetic_odds": 2.3,
+      "synthetic_odds": 3.1,
       "hit": false,
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "不的中 (実際: 4-9-6, 4点中)"
+      "reason": "不的中 (実際: 7-5-8, 4点中)"
     },
     {
-      "race_id": "202647121706",
-      "race_name": "裕也&なつ希ウェディング記念(C)",
-      "venue": "笠松",
+      "race_id": "202645121811",
+      "race_name": "やまなし畜産特別(B1B2)",
+      "venue": "川崎",
       "prediction_type": "reference",
       "investment": 400,
       "combo_count": 4,
       "per_bet_investment": 100,
-      "synthetic_odds": 2.9,
+      "synthetic_odds": 2.5,
       "hit": false,
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "不的中 (実際: 4-6-1, 4点中)"
+      "reason": "不的中 (実際: 5-7-12, 4点中)"
     },
     {
-      "race_id": "202650121706",
-      "race_name": "C1",
-      "venue": "園田",
+      "race_id": "202647121805",
+      "race_name": "還暦第60回オグリン生誕祭(C)",
+      "venue": "笠松",
       "prediction_type": "reference",
       "investment": 400,
       "combo_count": 4,
@@ -71,7 +56,22 @@
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "不的中 (実際: 3-1-4, 4点中)"
+      "reason": "不的中 (実際: 2-5-4, 4点中)"
+    },
+    {
+      "race_id": "202650121812",
+      "race_name": "プリンセチア賞C2",
+      "venue": "園田",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.05,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "不的中 (実際: 6-9-12, 4点中)"
     }
   ]
 }
