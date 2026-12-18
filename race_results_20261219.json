@@ -1,0 +1,149 @@
+{
+  "date": "2026/12/19",
+  "ymd": "20261219",
+  "generated_at": "2026-12-18 21:30:01",
+  "total_races": 1,
+  "hit_count": 0,
+  "miss_count": 0,
+  "unavailable_count": 1,
+  "no_pred_count": 0,
+  "valid_races": 0,
+  "total_investment": 0,
+  "total_return": 0,
+  "total_profit": 0,
+  "hit_rate": 0,
+  "recovery_rate": 0,
+  "summary_by_type": {
+    "recommend": {
+      "label": "推奨",
+      "total_races": 0,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    },
+    "reference": {
+      "label": "参考",
+      "total_races": 1,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    }
+  },
+  "races": [
+    {
+      "race_id": "202607040508",
+      "venue": "中京",
+      "race_num": "08",
+      "race_name": "ヤングJSFR中京第1戦",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.1,
+      "score_tier": "",
+      "distance": 2000,
+      "track": "芝",
+      "start_time": "13:35",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 20,
+            "馬名": "レッドレグルス",
+            "人気": null,
+            "補正後スコア": 71.4
+          },
+          {
+            "馬番": 5,
+            "馬名": "アドミラルシップ",
+            "人気": null,
+            "補正後スコア": 55.65
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 13,
+            "馬名": "コレデヨカロウ",
+            "人気": null
+          },
+          {
+            "馬番": 11,
+            "馬名": "ウインヘリオドール",
+            "人気": null
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 9,
+            "馬名": "ジェゼロ",
+            "人気": null
+          },
+          {
+            "馬番": 15,
+            "馬名": "シュプリームレルム",
+            "人気": null
+          },
+          {
+            "馬番": 21,
+            "馬名": "ウルフマン",
+            "人気": null
+          }
+        ],
+        "合成オッズ": 2.1,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            20,
+            5,
+            13
+          ],
+          [
+            20,
+            5,
+            11
+          ],
+          [
+            20,
+            13,
+            11
+          ],
+          [
+            5,
+            13,
+            11
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "20-5-13",
+        "20-5-11",
+        "20-13-11",
+        "5-13-11"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": "",
+      "predicted_pace": "スローペース"
+    }
+  ]
+}
