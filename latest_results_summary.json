@@ -1,77 +1,32 @@
 {
-  "ymd": "20261218",
-  "generated_at": "2026-12-18 20:03:21",
+  "ymd": "20261219",
+  "generated_at": "2026-12-19 17:31:25",
   "logic_version": "v12",
   "summary": {
-    "total_races": 4,
+    "total_races": 1,
     "hit_count": 0,
-    "miss_count": 4,
+    "miss_count": 1,
     "hit_rate": 0.0,
-    "total_investment": 1600,
+    "total_investment": 400,
     "total_payout": 0,
-    "net_profit": -1600,
+    "net_profit": -400,
     "recovery_rate": 0.0
   },
   "details": [
     {
-      "race_id": "202645121809",
-      "race_name": "今まで応援ありがとうございました!賞(C1)",
-      "venue": "川崎",
+      "race_id": "202607040508",
+      "race_name": "ヤングJSFR中京第1戦",
+      "venue": "中京",
       "prediction_type": "reference",
       "investment": 400,
       "combo_count": 4,
       "per_bet_investment": 100,
-      "synthetic_odds": 3.1,
+      "synthetic_odds": 2.1,
       "hit": false,
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "不的中 (実際: 7-5-8, 4点中)"
-    },
-    {
-      "race_id": "202645121811",
-      "race_name": "やまなし畜産特別(B1B2)",
-      "venue": "川崎",
-      "prediction_type": "reference",
-      "investment": 400,
-      "combo_count": 4,
-      "per_bet_investment": 100,
-      "synthetic_odds": 2.5,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -400,
-      "reason": "不的中 (実際: 5-7-12, 4点中)"
-    },
-    {
-      "race_id": "202647121805",
-      "race_name": "還暦第60回オグリン生誕祭(C)",
-      "venue": "笠松",
-      "prediction_type": "reference",
-      "investment": 400,
-      "combo_count": 4,
-      "per_bet_investment": 100,
-      "synthetic_odds": 2.25,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -400,
-      "reason": "不的中 (実際: 2-5-4, 4点中)"
-    },
-    {
-      "race_id": "202650121812",
-      "race_name": "プリンセチア賞C2",
-      "venue": "園田",
-      "prediction_type": "reference",
-      "investment": 400,
-      "combo_count": 4,
-      "per_bet_investment": 100,
-      "synthetic_odds": 2.05,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -400,
-      "reason": "不的中 (実際: 6-9-12, 4点中)"
+      "reason": "不的中 (実際: 1-4-9, 4点中)"
     }
   ]
 }
