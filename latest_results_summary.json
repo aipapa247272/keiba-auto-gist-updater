@@ -1,16 +1,62 @@
 {
-  "ymd": "20261220",
-  "generated_at": "2026-12-20 20:40:56",
+  "ymd": "20261221",
+  "generated_at": "2026-12-20 22:54:55",
   "logic_version": "v12",
   "summary": {
-    "total_races": 0,
+    "total_races": 3,
     "hit_count": 0,
-    "miss_count": 0,
-    "hit_rate": 0,
-    "total_investment": 0,
+    "miss_count": 3,
+    "hit_rate": 0.0,
+    "total_investment": 5000,
     "total_payout": 0,
-    "net_profit": 0,
-    "recovery_rate": 0
+    "net_profit": -5000,
+    "recovery_rate": 0.0
   },
-  "details": []
+  "details": [
+    {
+      "race_id": "202642122101",
+      "race_name": "C3四",
+      "venue": "浦和",
+      "prediction_type": "recommend",
+      "investment": 2300,
+      "combo_count": 23,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.85,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2300,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202642122108",
+      "race_name": "寒桜賞(C2)",
+      "venue": "浦和",
+      "prediction_type": "recommend",
+      "investment": 2300,
+      "combo_count": 23,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.75,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2300,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202636122102",
+      "race_name": "C1",
+      "venue": "水沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.35,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
 }
