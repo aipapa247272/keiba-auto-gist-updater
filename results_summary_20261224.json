@@ -1,16 +1,16 @@
 {
   "ymd": "20261224",
-  "generated_at": "2026-12-24 00:02:43",
+  "generated_at": "2026-12-24 19:29:01",
   "logic_version": "v12",
   "summary": {
     "total_races": 5,
-    "hit_count": 0,
-    "miss_count": 5,
-    "hit_rate": 0.0,
+    "hit_count": 1,
+    "miss_count": 4,
+    "hit_rate": 20.0,
     "total_investment": 5600,
-    "total_payout": 0,
-    "net_profit": -5600,
-    "recovery_rate": 0.0
+    "total_payout": 360,
+    "net_profit": -5240,
+    "recovery_rate": 6.4
   },
   "details": [
     {
@@ -26,7 +26,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -2300,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 1-4-3, 23点中)"
     },
     {
       "race_id": "202642122409",
@@ -41,7 +41,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -2100,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 3-1-9, 21点中)"
     },
     {
       "race_id": "202644122411",
@@ -56,7 +56,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 11-10-5, 4点中)"
     },
     {
       "race_id": "202648122409",
@@ -67,11 +67,11 @@
       "combo_count": 4,
       "per_bet_investment": 100,
       "synthetic_odds": 2.7,
-      "hit": false,
-      "hit_type": null,
-      "payout": 0,
-      "profit": -400,
-      "reason": "着順データなし"
+      "hit": true,
+      "hit_type": "三連複",
+      "payout": 360,
+      "profit": -40,
+      "reason": "的中 8-9-10"
     },
     {
       "race_id": "202650122408",
@@ -86,7 +86,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 2-10-12, 4点中)"
     }
   ]
 }
