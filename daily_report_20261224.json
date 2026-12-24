@@ -1,7 +1,7 @@
 {
   "report_type": "daily",
-  "target_date": "2026-12-24",
-  "generated_at": "2026-12-24 19:56:04",
+  "target_date": "20261224",
+  "generated_at": "2026-12-24 19:56:58",
   "summary": {
     "total_races": 5,
     "hits": 0,
@@ -25,7 +25,7 @@
       "track": "ダ",
       "distance": 1400,
       "turbulence": "中",
-      "predicted_pace": "ミドルペース",
+      "predicted_pace": "ハイペース",
       "axis_runstyles": [
         "不明",
         "不明",
@@ -45,7 +45,7 @@
       "track": "ダ",
       "distance": 1400,
       "turbulence": "低",
-      "predicted_pace": "ミドルペース",
+      "predicted_pace": "ハイペース",
       "axis_runstyles": [
         "不明",
         "不明"
@@ -167,7 +167,7 @@
     }
   },
   "pace_analysis": {
-    "ミドルペース": {
+    "ハイペース": {
       "races": 2,
       "hits": 0,
       "hit_rate": 0.0,
@@ -209,7 +209,7 @@
     },
     {
       "category": "レース展開",
-      "suggestion": "ミドルペースのレースが的中しやすい（的中率0.0%）",
+      "suggestion": "ハイペースのレースが的中しやすい（的中率0.0%）",
       "priority": "medium"
     }
   ]
