@@ -1,0 +1,77 @@
+{
+  "ymd": "20261225",
+  "generated_at": "2026-12-24 22:22:44",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 4,
+    "hit_count": 0,
+    "miss_count": 4,
+    "hit_rate": 0.0,
+    "total_investment": 1600,
+    "total_payout": 0,
+    "net_profit": -1600,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202642122504",
+      "race_name": "特選(C3)",
+      "venue": "浦和",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.0,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202646122509",
+      "race_name": "B26",
+      "venue": "金沢",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.5,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202648122501",
+      "race_name": "ゆく年疾風戦(C)",
+      "venue": "名古屋",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.1,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202648122509",
+      "race_name": "B11組",
+      "venue": "名古屋",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.05,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}
