@@ -1,315 +1,441 @@
 {
-  "date": "20261227",
-  "generated_at": "2026-12-26T04:42:43.369522+09:00",
-  "is_weekend": true,
-  "weekday": "日",
-  "total_race_count": 24,
-  "total_venues": 2,
-  "jra_races": 24,
-  "nar_races": 0,
+  "date": "20261228",
+  "generated_at": "2026-12-27T03:45:14.492225+09:00",
+  "is_weekend": false,
+  "weekday": "月",
+  "total_race_count": 34,
+  "total_venues": 3,
+  "jra_races": 0,
+  "nar_races": 34,
   "race_ids": [
-    "202606050801",
-    "202606050802",
-    "202606050803",
-    "202606050804",
-    "202606050805",
-    "202606050806",
-    "202606050807",
-    "202606050808",
-    "202606050809",
-    "202606050810",
-    "202606050811",
-    "202606050812",
-    "202609050801",
-    "202609050802",
-    "202609050803",
-    "202609050804",
-    "202609050805",
-    "202609050806",
-    "202609050807",
-    "202609050808",
-    "202609050809",
-    "202609050810",
-    "202609050811",
-    "202609050812"
+    "202644122801",
+    "202644122802",
+    "202644122803",
+    "202644122804",
+    "202644122805",
+    "202644122806",
+    "202644122807",
+    "202644122808",
+    "202644122809",
+    "202644122810",
+    "202647122801",
+    "202647122802",
+    "202647122803",
+    "202647122804",
+    "202647122805",
+    "202647122806",
+    "202647122807",
+    "202647122808",
+    "202647122809",
+    "202647122810",
+    "202647122811",
+    "202647122812",
+    "202665122801",
+    "202665122802",
+    "202665122803",
+    "202665122804",
+    "202665122805",
+    "202665122806",
+    "202665122807",
+    "202665122808",
+    "202665122809",
+    "202665122810",
+    "202665122811",
+    "202665122812"
   ],
   "selected_predictions": [
     {
-      "race_id": "202606050801",
+      "race_id": "202644122801",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 1,
         "レース名": "1R"
       }
     },
     {
-      "race_id": "202606050802",
+      "race_id": "202644122802",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 2,
         "レース名": "2R"
       }
     },
     {
-      "race_id": "202606050803",
+      "race_id": "202644122803",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 3,
         "レース名": "3R"
       }
     },
     {
-      "race_id": "202606050804",
+      "race_id": "202644122804",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 4,
         "レース名": "4R"
       }
     },
     {
-      "race_id": "202606050805",
+      "race_id": "202644122805",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 5,
         "レース名": "5R"
       }
     },
     {
-      "race_id": "202606050806",
+      "race_id": "202644122806",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 6,
         "レース名": "6R"
       }
     },
     {
-      "race_id": "202606050807",
+      "race_id": "202644122807",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 7,
         "レース名": "7R"
       }
     },
     {
-      "race_id": "202606050808",
+      "race_id": "202644122808",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 8,
         "レース名": "8R"
       }
     },
     {
-      "race_id": "202606050809",
+      "race_id": "202644122809",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 9,
         "レース名": "9R"
       }
     },
     {
-      "race_id": "202606050810",
+      "race_id": "202644122810",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "大井",
+        "venue_code": "44",
+        "venue_type": "NAR",
         "race_no": 10,
         "レース名": "10R"
       }
     },
     {
-      "race_id": "202606050811",
+      "race_id": "202647122801",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 1,
+        "レース名": "1R"
+      }
+    },
+    {
+      "race_id": "202647122802",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 2,
+        "レース名": "2R"
+      }
+    },
+    {
+      "race_id": "202647122803",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 3,
+        "レース名": "3R"
+      }
+    },
+    {
+      "race_id": "202647122804",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 4,
+        "レース名": "4R"
+      }
+    },
+    {
+      "race_id": "202647122805",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 5,
+        "レース名": "5R"
+      }
+    },
+    {
+      "race_id": "202647122806",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 6,
+        "レース名": "6R"
+      }
+    },
+    {
+      "race_id": "202647122807",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 7,
+        "レース名": "7R"
+      }
+    },
+    {
+      "race_id": "202647122808",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 8,
+        "レース名": "8R"
+      }
+    },
+    {
+      "race_id": "202647122809",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 9,
+        "レース名": "9R"
+      }
+    },
+    {
+      "race_id": "202647122810",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
+        "race_no": 10,
+        "レース名": "10R"
+      }
+    },
+    {
+      "race_id": "202647122811",
+      "race_info": {
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
         "race_no": 11,
         "レース名": "11R"
       }
     },
     {
-      "race_id": "202606050812",
+      "race_id": "202647122812",
       "race_info": {
-        "venue": "中山",
-        "venue_code": "06",
-        "venue_type": "JRA",
+        "venue": "笠松",
+        "venue_code": "47",
+        "venue_type": "NAR",
         "race_no": 12,
         "レース名": "12R"
       }
     },
     {
-      "race_id": "202609050801",
+      "race_id": "202665122801",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 1,
         "レース名": "1R"
       }
     },
     {
-      "race_id": "202609050802",
+      "race_id": "202665122802",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 2,
         "レース名": "2R"
       }
     },
     {
-      "race_id": "202609050803",
+      "race_id": "202665122803",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 3,
         "レース名": "3R"
       }
     },
     {
-      "race_id": "202609050804",
+      "race_id": "202665122804",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 4,
         "レース名": "4R"
       }
     },
     {
-      "race_id": "202609050805",
+      "race_id": "202665122805",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 5,
         "レース名": "5R"
       }
     },
     {
-      "race_id": "202609050806",
+      "race_id": "202665122806",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 6,
         "レース名": "6R"
       }
     },
     {
-      "race_id": "202609050807",
+      "race_id": "202665122807",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 7,
         "レース名": "7R"
       }
     },
     {
-      "race_id": "202609050808",
+      "race_id": "202665122808",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 8,
         "レース名": "8R"
       }
     },
     {
-      "race_id": "202609050809",
+      "race_id": "202665122809",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 9,
         "レース名": "9R"
       }
     },
     {
-      "race_id": "202609050810",
+      "race_id": "202665122810",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 10,
         "レース名": "10R"
       }
     },
     {
-      "race_id": "202609050811",
+      "race_id": "202665122811",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 11,
         "レース名": "11R"
       }
     },
     {
-      "race_id": "202609050812",
+      "race_id": "202665122812",
       "race_info": {
-        "venue": "阪神",
-        "venue_code": "09",
-        "venue_type": "JRA",
+        "venue": "帯広ば",
+        "venue_code": "65",
+        "venue_type": "NAR",
         "race_no": 12,
         "レース名": "12R"
       }
     }
   ],
   "races_by_venue": {
-    "06": {
-      "name": "中山",
-      "type": "JRA",
+    "44": {
+      "name": "大井",
+      "type": "NAR",
       "race_id_map": {
-        "1": "202606050801",
-        "2": "202606050802",
-        "3": "202606050803",
-        "4": "202606050804",
-        "5": "202606050805",
-        "6": "202606050806",
-        "7": "202606050807",
-        "8": "202606050808",
-        "9": "202606050809",
-        "10": "202606050810",
-        "11": "202606050811",
-        "12": "202606050812"
+        "1": "202644122801",
+        "2": "202644122802",
+        "3": "202644122803",
+        "4": "202644122804",
+        "5": "202644122805",
+        "6": "202644122806",
+        "7": "202644122807",
+        "8": "202644122808",
+        "9": "202644122809",
+        "10": "202644122810"
       }
     },
-    "09": {
-      "name": "阪神",
-      "type": "JRA",
+    "47": {
+      "name": "笠松",
+      "type": "NAR",
       "race_id_map": {
-        "1": "202609050801",
-        "2": "202609050802",
-        "3": "202609050803",
-        "4": "202609050804",
-        "5": "202609050805",
-        "6": "202609050806",
-        "7": "202609050807",
-        "8": "202609050808",
-        "9": "202609050809",
-        "10": "202609050810",
-        "11": "202609050811",
-        "12": "202609050812"
+        "1": "202647122801",
+        "2": "202647122802",
+        "3": "202647122803",
+        "4": "202647122804",
+        "5": "202647122805",
+        "6": "202647122806",
+        "7": "202647122807",
+        "8": "202647122808",
+        "9": "202647122809",
+        "10": "202647122810",
+        "11": "202647122811",
+        "12": "202647122812"
+      }
+    },
+    "65": {
+      "name": "帯広ば",
+      "type": "NAR",
+      "race_id_map": {
+        "1": "202665122801",
+        "2": "202665122802",
+        "3": "202665122803",
+        "4": "202665122804",
+        "5": "202665122805",
+        "6": "202665122806",
+        "7": "202665122807",
+        "8": "202665122808",
+        "9": "202665122809",
+        "10": "202665122810",
+        "11": "202665122811",
+        "12": "202665122812"
       }
     }
   }
