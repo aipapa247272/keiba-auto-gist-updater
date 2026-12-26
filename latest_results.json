@@ -1,7 +1,7 @@
 {
   "date": "2026/12/26",
   "ymd": "20261226",
-  "generated_at": "2026-12-26 18:46:40",
+  "generated_at": "2026-12-26 18:47:04",
   "total_races": 1,
   "hit_count": 0,
   "miss_count": 1,
@@ -344,7 +344,8 @@
         }
       },
       "weather": "",
-      "track_condition": ""
+      "track_condition": "",
+      "predicted_pace": "ミドルペース"
     }
   ]
 }
