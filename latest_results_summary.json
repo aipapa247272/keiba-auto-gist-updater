@@ -1,32 +1,62 @@
 {
-  "ymd": "20261227",
-  "generated_at": "2026-12-27 20:02:08",
+  "ymd": "20261228",
+  "generated_at": "2026-12-27 23:22:50",
   "logic_version": "v12",
   "summary": {
-    "total_races": 1,
+    "total_races": 3,
     "hit_count": 0,
-    "miss_count": 1,
+    "miss_count": 3,
     "hit_rate": 0.0,
-    "total_investment": 400,
+    "total_investment": 3000,
     "total_payout": 0,
-    "net_profit": -400,
+    "net_profit": -3000,
     "recovery_rate": 0.0
   },
   "details": [
     {
-      "race_id": "202606050811",
-      "race_name": "有馬記念",
-      "venue": "中山",
+      "race_id": "202644122808",
+      "race_name": "オープス中郷賞競走(B1)",
+      "venue": "大井",
+      "prediction_type": "recommend",
+      "investment": 2200,
+      "combo_count": 22,
+      "per_bet_investment": 100,
+      "synthetic_odds": 5.1,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2200,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202644122810",
+      "race_name": "2026ラストトゥインクル賞競走(A2)",
+      "venue": "大井",
       "prediction_type": "reference",
       "investment": 400,
       "combo_count": 4,
       "per_bet_investment": 100,
-      "synthetic_odds": 2.48,
+      "synthetic_odds": 2.55,
       "hit": false,
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "不的中 (実際: 1-15-2, 4点中)"
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202647122802",
+      "race_name": "うぎちゃみパイセン生誕祭!!!(C)",
+      "venue": "笠松",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.35,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
     }
   ]
 }
