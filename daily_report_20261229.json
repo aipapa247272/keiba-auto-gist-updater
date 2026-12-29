@@ -1,21 +1,59 @@
 {
   "report_type": "daily",
-  "target_date": "2026-12-29",
-  "generated_at": "2026-12-29 00:20:08",
+  "target_date": "20261229",
+  "generated_at": "2026-12-29 20:43:41",
   "summary": {
-    "total_races": 3,
+    "total_races": 8,
     "hits": 0,
-    "misses": 3,
+    "misses": 8,
     "hit_rate": 0.0,
-    "total_investment": 3000,
+    "total_investment": 8400,
     "total_payout": 0,
-    "profit": -3000,
+    "profit": -8400,
     "recovery_rate": 0.0
   },
   "race_analysis": [
     {
-      "race_id": "202644122808",
+      "race_id": "202636122905",
+      "venue": "水沢",
+      "race_number": "",
+      "is_hit": false,
+      "investment": 2100,
+      "payout": 0,
+      "profit": -2100,
+      "num_horses": 0,
+      "track": "ダ",
+      "distance": 1400,
+      "turbulence": "中",
+      "predicted_pace": "ハイペース",
+      "axis_runstyles": [
+        "不明",
+        "不明"
+      ],
+      "hole_count": 5
+    },
+    {
+      "race_id": "202644122911",
       "venue": "大井",
+      "race_number": "",
+      "is_hit": false,
+      "investment": 2100,
+      "payout": 0,
+      "profit": -2100,
+      "num_horses": 0,
+      "track": "ダ",
+      "distance": 1200,
+      "turbulence": "中",
+      "predicted_pace": "ハイペース",
+      "axis_runstyles": [
+        "不明",
+        "不明"
+      ],
+      "hole_count": 5
+    },
+    {
+      "race_id": "202654122904",
+      "venue": "高知",
       "race_number": "",
       "is_hit": false,
       "investment": 2200,
@@ -25,7 +63,7 @@
       "track": "ダ",
       "distance": 1400,
       "turbulence": "中",
-      "predicted_pace": "ミドルペース",
+      "predicted_pace": "スローペース",
       "axis_runstyles": [
         "不明",
         "不明"
@@ -36,50 +74,77 @@
   "performance_by_segment": {
     "by_num_horses": {
       "0": {
-        "races": 3,
+        "races": 8,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 3000,
+        "investment": 8400,
         "payout": 0,
-        "profit": -3000,
+        "profit": -8400,
         "recovery_rate": 0.0
       }
     },
     "by_track": {
       "ダ": {
-        "races": 1,
+        "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 2200,
+        "investment": 6400,
         "payout": 0,
-        "profit": -2200,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     },
     "by_distance_category": {
       "マイル": {
+        "races": 2,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 4300,
+        "payout": 0,
+        "profit": -4300,
+        "recovery_rate": 0.0
+      },
+      "短距離": {
         "races": 1,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 2200,
+        "investment": 2100,
         "payout": 0,
-        "profit": -2200,
+        "profit": -2100,
         "recovery_rate": 0.0
       }
     },
     "by_turbulence": {
       "中": {
-        "races": 1,
+        "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 2200,
+        "investment": 6400,
         "payout": 0,
-        "profit": -2200,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     },
     "by_venue": {
+      "水沢": {
+        "races": 1,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 2100,
+        "payout": 0,
+        "profit": -2100,
+        "recovery_rate": 0.0
+      },
       "大井": {
+        "races": 3,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 2900,
+        "payout": 0,
+        "profit": -2900,
+        "recovery_rate": 0.0
+      },
+      "高知": {
         "races": 2,
         "hits": 0,
         "hit_rate": 0.0,
@@ -96,22 +161,47 @@
         "payout": 0,
         "profit": -400,
         "recovery_rate": 0.0
+      },
+      "園田": {
+        "races": 1,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "investment": 400,
+        "payout": 0,
+        "profit": -400,
+        "recovery_rate": 0.0
       }
     },
     "by_hole_count": {
       "5": {
-        "races": 1,
+        "races": 3,
         "hits": 0,
         "hit_rate": 0.0,
-        "investment": 2200,
+        "investment": 6400,
         "payout": 0,
-        "profit": -2200,
+        "profit": -6400,
         "recovery_rate": 0.0
       }
     }
   },
   "pace_analysis": {
-    "ミドルペース": {
+    "ハイペース": {
+      "races": 2,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "investment": 4200,
+      "payout": 0,
+      "profit": -4200,
+      "recovery_rate": 0.0,
+      "axis_runstyle_performance": {
+        "不明": {
+          "races": 4,
+          "hits": 0,
+          "hit_rate": 0.0
+        }
+      }
+    },
+    "スローペース": {
       "races": 1,
       "hits": 0,
       "hit_rate": 0.0,
@@ -153,7 +243,7 @@
     },
     {
       "category": "レース展開",
-      "suggestion": "ミドルペースのレースが的中しやすい（的中率0.0%）",
+      "suggestion": "ハイペースのレースが的中しやすい（的中率0.0%）",
       "priority": "medium"
     }
   ]
