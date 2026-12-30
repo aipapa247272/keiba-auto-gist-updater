@@ -1,0 +1,573 @@
+{
+  "date": "2026/12/31",
+  "ymd": "20261231",
+  "generated_at": "2026-12-30 21:40:55",
+  "total_races": 5,
+  "hit_count": 0,
+  "miss_count": 0,
+  "unavailable_count": 5,
+  "no_pred_count": 0,
+  "valid_races": 0,
+  "total_investment": 0,
+  "total_return": 0,
+  "total_profit": 0,
+  "hit_rate": 0,
+  "recovery_rate": 0,
+  "summary_by_type": {
+    "recommend": {
+      "label": "推奨",
+      "total_races": 0,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    },
+    "reference": {
+      "label": "参考",
+      "total_races": 5,
+      "hit_count": 0,
+      "valid_races": 0,
+      "total_investment": 0,
+      "total_return": 0,
+      "total_profit": 0,
+      "hit_rate": 0,
+      "recovery_rate": 0
+    }
+  },
+  "races": [
+    {
+      "race_id": "202636123102",
+      "venue": "水沢",
+      "race_num": "02",
+      "race_name": "C1",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 3.35,
+      "score_tier": "",
+      "distance": 1400,
+      "track": "ダ",
+      "start_time": "11:05",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 2,
+            "馬名": "ダンストンセリュー",
+            "人気": 4,
+            "補正後スコア": 85.15
+          },
+          {
+            "馬番": 9,
+            "馬名": "インテンシーヴォ",
+            "人気": 2,
+            "補正後スコア": 84.0
+          },
+          {
+            "馬番": 5,
+            "馬名": "サンスノーホワイト",
+            "人気": 5,
+            "補正後スコア": 78.9
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 10,
+            "馬名": "カレンルシェルブル",
+            "人気": 1
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 8,
+            "馬名": "フェリアフローレス",
+            "人気": 11
+          },
+          {
+            "馬番": 11,
+            "馬名": "モズホンマデッカ",
+            "人気": 6
+          },
+          {
+            "馬番": 4,
+            "馬名": "エイシンヒアカムズ",
+            "人気": 9
+          }
+        ],
+        "合成オッズ": 3.35,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            2,
+            9,
+            5
+          ],
+          [
+            2,
+            9,
+            10
+          ],
+          [
+            2,
+            5,
+            10
+          ],
+          [
+            9,
+            5,
+            10
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "2-9-5",
+        "2-9-10",
+        "2-5-10",
+        "9-5-10"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": ""
+    },
+    {
+      "race_id": "202647123110",
+      "venue": "笠松",
+      "race_num": "10",
+      "race_name": "大晦日特別(A)",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 3.15,
+      "score_tier": "",
+      "distance": 1900,
+      "track": "ダ",
+      "start_time": "15:20",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 1,
+            "馬名": "スタンレー",
+            "人気": 5,
+            "補正後スコア": 91.0
+          },
+          {
+            "馬番": 6,
+            "馬名": "スターサンドビーチ",
+            "人気": 4,
+            "補正後スコア": 60.9
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 7,
+            "馬名": "テーオーターナー",
+            "人気": 3
+          },
+          {
+            "馬番": 9,
+            "馬名": "ラマンシュ",
+            "人気": 2
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 5,
+            "馬名": "プライムライン",
+            "人気": 9
+          },
+          {
+            "馬番": 4,
+            "馬名": "ジャスパーバローズ",
+            "人気": 8
+          },
+          {
+            "馬番": 2,
+            "馬名": "スペイドアン",
+            "人気": 6
+          }
+        ],
+        "合成オッズ": 3.15,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            1,
+            6,
+            7
+          ],
+          [
+            1,
+            6,
+            9
+          ],
+          [
+            1,
+            7,
+            9
+          ],
+          [
+            6,
+            7,
+            9
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "1-6-7",
+        "1-6-9",
+        "1-7-9",
+        "6-7-9"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": ""
+    },
+    {
+      "race_id": "202647123111",
+      "venue": "笠松",
+      "race_num": "11",
+      "race_name": "東海ゴールドカップ重賞",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.05,
+      "score_tier": "",
+      "distance": 2500,
+      "track": "ダ",
+      "start_time": "15:55",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 6,
+            "馬名": "エイシンガウディ",
+            "人気": 3,
+            "補正後スコア": 69.0
+          },
+          {
+            "馬番": 2,
+            "馬名": "エイシンピストン",
+            "人気": 2,
+            "補正後スコア": 52.85
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 4,
+            "馬名": "タロ",
+            "人気": 1
+          },
+          {
+            "馬番": 8,
+            "馬名": "リプリー",
+            "人気": 5
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 5,
+            "馬名": "グランゲレーロ",
+            "人気": 10
+          },
+          {
+            "馬番": 7,
+            "馬名": "ウィズフィリップ",
+            "人気": 9
+          },
+          {
+            "馬番": 1,
+            "馬名": "ヴェルテックス",
+            "人気": 8
+          }
+        ],
+        "合成オッズ": 2.05,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            6,
+            2,
+            8
+          ],
+          [
+            6,
+            4,
+            8
+          ],
+          [
+            2,
+            4,
+            8
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "6-2-4",
+        "6-2-8",
+        "6-4-8",
+        "2-4-8"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": ""
+    },
+    {
+      "race_id": "202650123108",
+      "venue": "園田",
+      "race_num": "08",
+      "race_name": "C1",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.4,
+      "score_tier": "",
+      "distance": 1400,
+      "track": "ダ",
+      "start_time": "14:20",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 9,
+            "馬名": "マカホウ",
+            "人気": 3,
+            "補正後スコア": 91.1
+          },
+          {
+            "馬番": 8,
+            "馬名": "ヒマラヤミュサ",
+            "人気": 7,
+            "補正後スコア": 89.0
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 5,
+            "馬名": "クロカミジョウ",
+            "人気": 2
+          },
+          {
+            "馬番": 6,
+            "馬名": "メイショウヒタカミ",
+            "人気": 1
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 10,
+            "馬名": "ウイングラドナス",
+            "人気": 10
+          },
+          {
+            "馬番": 3,
+            "馬名": "ココロネ",
+            "人気": 9
+          },
+          {
+            "馬番": 7,
+            "馬名": "アカオー",
+            "人気": 6
+          }
+        ],
+        "合成オッズ": 2.4,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            9,
+            8,
+            5
+          ],
+          [
+            9,
+            8,
+            6
+          ],
+          [
+            9,
+            5,
+            6
+          ],
+          [
+            8,
+            5,
+            6
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "9-8-5",
+        "9-8-6",
+        "9-5-6",
+        "8-5-6"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": ""
+    },
+    {
+      "race_id": "202654123101",
+      "venue": "高知",
+      "race_num": "01",
+      "race_name": "C3ー11",
+      "prediction_type": "reference",
+      "prediction_label": "参考",
+      "ref_rank": "⭐⭐",
+      "note": "合成オッズが推奨基準未満。自己判断でご参考ください。",
+      "synthetic_odds": 2.05,
+      "score_tier": "",
+      "distance": 1300,
+      "track": "ダ",
+      "start_time": "13:45",
+      "betting_plan": {
+        "軸": [
+          {
+            "馬番": 5,
+            "馬名": "ワンダーミューズ",
+            "人気": 2,
+            "補正後スコア": 101.0
+          },
+          {
+            "馬番": 10,
+            "馬名": "ブラストビート",
+            "人気": 1,
+            "補正後スコア": 96.5
+          }
+        ],
+        "相手": [
+          {
+            "馬番": 1,
+            "馬名": "スリーキズナヒメ",
+            "人気": 3
+          },
+          {
+            "馬番": 4,
+            "馬名": "デアアテナ",
+            "人気": 5
+          }
+        ],
+        "穴": [
+          {
+            "馬番": 11,
+            "馬名": "シェルブールレイン",
+            "人気": 9
+          },
+          {
+            "馬番": 7,
+            "馬名": "アキヤン",
+            "人気": 10
+          },
+          {
+            "馬番": 9,
+            "馬名": "アキロック",
+            "人気": 11
+          }
+        ],
+        "合成オッズ": 2.05,
+        "組み合わせ数": 4,
+        "全買い目": [
+          [
+            5,
+            10,
+            1
+          ],
+          [
+            5,
+            10,
+            4
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            10,
+            1,
+            4
+          ]
+        ],
+        "投資額": 400
+      },
+      "status": "結果取得不可",
+      "predicted": [
+        "5-10-1",
+        "5-10-4",
+        "5-1-4",
+        "10-1-4"
+      ],
+      "actual": [],
+      "hit": false,
+      "investment": 400,
+      "per_bet_investment": 100,
+      "return": 0,
+      "profit": 0,
+      "aggregate_excluded": true,
+      "payouts": {},
+      "horse_weights": [],
+      "all_horses_result": [],
+      "race_verification": {},
+      "virtual_bets_result": {},
+      "weather": "",
+      "track_condition": ""
+    }
+  ]
+}
