@@ -1,7 +1,7 @@
 {
   "report_type": "daily",
-  "target_date": "20261230",
-  "generated_at": "2026-12-30 20:10:30",
+  "target_date": "2026-12-30",
+  "generated_at": "2026-12-30 20:41:24",
   "summary": {
     "total_races": 8,
     "hits": 0,
@@ -25,7 +25,7 @@
       "track": "ダ",
       "distance": 1600,
       "turbulence": "低",
-      "predicted_pace": "ハイペース",
+      "predicted_pace": "ミドルペース",
       "axis_runstyles": [
         "不明",
         "不明"
@@ -44,7 +44,7 @@
       "track": "ダ",
       "distance": 1400,
       "turbulence": "低",
-      "predicted_pace": "ハイペース",
+      "predicted_pace": "ミドルペース",
       "axis_runstyles": [
         "不明",
         "不明"
@@ -63,7 +63,7 @@
       "track": "ダ",
       "distance": 1600,
       "turbulence": "低",
-      "predicted_pace": "スローペース",
+      "predicted_pace": "ミドルペース",
       "axis_runstyles": [
         "不明",
         "不明"
@@ -158,33 +158,17 @@
     }
   },
   "pace_analysis": {
-    "ハイペース": {
-      "races": 2,
+    "ミドルペース": {
+      "races": 3,
       "hits": 0,
       "hit_rate": 0.0,
-      "investment": 4200,
+      "investment": 6300,
       "payout": 0,
-      "profit": -4200,
+      "profit": -6300,
       "recovery_rate": 0.0,
       "axis_runstyle_performance": {
         "不明": {
-          "races": 4,
-          "hits": 0,
-          "hit_rate": 0.0
-        }
-      }
-    },
-    "スローペース": {
-      "races": 1,
-      "hits": 0,
-      "hit_rate": 0.0,
-      "investment": 2100,
-      "payout": 0,
-      "profit": -2100,
-      "recovery_rate": 0.0,
-      "axis_runstyle_performance": {
-        "不明": {
-          "races": 2,
+          "races": 6,
           "hits": 0,
           "hit_rate": 0.0
         }
@@ -216,7 +200,7 @@
     },
     {
       "category": "レース展開",
-      "suggestion": "ハイペースのレースが的中しやすい（的中率0.0%）",
+      "suggestion": "ミドルペースのレースが的中しやすい（的中率0.0%）",
       "priority": "medium"
     }
   ]
