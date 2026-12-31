@@ -1,0 +1,47 @@
+{
+  "ymd": "20270101",
+  "generated_at": "2026-12-31 21:45:56",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 2,
+    "hit_count": 0,
+    "miss_count": 2,
+    "hit_rate": 0.0,
+    "total_investment": 2600,
+    "total_payout": 0,
+    "net_profit": -2600,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202745010102",
+      "race_name": "お年玉賞(C3)",
+      "venue": "川崎",
+      "prediction_type": "recommend",
+      "investment": 2200,
+      "combo_count": 22,
+      "per_bet_investment": 100,
+      "synthetic_odds": 17.9,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -2200,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202754010109",
+      "race_name": "C3ー12",
+      "venue": "高知",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.25,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}
