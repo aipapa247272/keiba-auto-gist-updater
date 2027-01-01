@@ -1,6 +1,6 @@
 {
   "ymd": "20270101",
-  "generated_at": "2027-01-01 01:06:22",
+  "generated_at": "2027-01-01 20:47:17",
   "logic_version": "v12",
   "summary": {
     "total_races": 2,
@@ -26,7 +26,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -2200,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 1-11-9, 22点中)"
     },
     {
       "race_id": "202754010109",
@@ -41,7 +41,7 @@
       "hit_type": null,
       "payout": 0,
       "profit": -400,
-      "reason": "着順データなし"
+      "reason": "不的中 (実際: 6-2-7, 4点中)"
     }
   ]
 }
