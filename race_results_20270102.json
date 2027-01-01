@@ -1,7 +1,7 @@
 {
   "date": "2027/01/02",
   "ymd": "20270102",
-  "generated_at": "2027-01-01 21:31:53",
+  "generated_at": "2027-01-01 21:51:15",
   "total_races": 4,
   "hit_count": 0,
   "miss_count": 0,
@@ -142,8 +142,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     },
     {
       "race_id": "202745010209",
@@ -249,8 +248,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     },
     {
       "race_id": "202750010208",
@@ -357,8 +355,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     },
     {
       "race_id": "202750010212",
@@ -464,8 +461,7 @@
       "race_verification": {},
       "virtual_bets_result": {},
       "weather": "",
-      "track_condition": "",
-      "predicted_pace": "ハイペース"
+      "track_condition": ""
     }
   ]
 }
