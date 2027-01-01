@@ -1,0 +1,77 @@
+{
+  "ymd": "20270102",
+  "generated_at": "2027-01-01 21:31:53",
+  "logic_version": "v12",
+  "summary": {
+    "total_races": 4,
+    "hit_count": 0,
+    "miss_count": 4,
+    "hit_rate": 0.0,
+    "total_investment": 1600,
+    "total_payout": 0,
+    "net_profit": -1600,
+    "recovery_rate": 0.0
+  },
+  "details": [
+    {
+      "race_id": "202745010203",
+      "race_name": "めんこ賞(C3)",
+      "venue": "川崎",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.0,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202745010209",
+      "race_name": "福笑い賞(C1)",
+      "venue": "川崎",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.15,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202750010208",
+      "race_name": "今年もネット投票は楽天で賞C2一",
+      "venue": "園田",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 2.95,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    },
+    {
+      "race_id": "202750010212",
+      "race_name": "C1",
+      "venue": "園田",
+      "prediction_type": "reference",
+      "investment": 400,
+      "combo_count": 4,
+      "per_bet_investment": 100,
+      "synthetic_odds": 3.45,
+      "hit": false,
+      "hit_type": null,
+      "payout": 0,
+      "profit": -400,
+      "reason": "着順データなし"
+    }
+  ]
+}
